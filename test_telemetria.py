@@ -26,6 +26,55 @@ def kill(weapon='WeapKar98k_C',sec=20,reason='HeadShot',team=2):
       killerDamageInfo={'damageReason':reason,'damageCauserName':weapon},
       finishDamageInfo={},attackId=sec)
 class TelemetryTests(unittest.TestCase):
+    def test_rivalries_only_count_confirmed_member_kills_on_opposing_teams(self):
+        cross=kill(sec=30,reason='TorsoShot')
+        team=kill(sec=31,reason='TorsoShot',team=1)
+        rivalries=[]
+        t.parse_events(frame([cross,cross,team]),{A,B},rivalries)
+        self.assertEqual(rivalries,[{'killer_account_id':A,'victim_account_id':B}])
+
+    def test_rivalry_rankings_aggregate_killers_victims_and_coverage(self):
+        now=datetime(2026,12,3,16,tzinfo=timezone.utc)
+        def record(mid,players,pairs):
+            raw={aid:t.empty_player() for aid in players}
+            return {'id':mid,'at':'2026-12-02T12:00:00Z','mode':'squad-fpp','status':'normal',
+                    'season_id':'s77','players':{aid:{} for aid in players},
+                    'telemetria':{'version':t.VERSION,'players':raw,'rivalries':pairs}}
+        cache={'partidas':{
+            'one':record('one',[A,B],[{'killer_account_id':A,'victim_account_id':B},
+                                      {'killer_account_id':A,'victim_account_id':B},
+                                      {'killer_account_id':B,'victim_account_id':A}]),
+            'two':record('two',[A,'account.c'],[{'killer_account_id':A,'victim_account_id':'account.c'}])}}
+        roster={'Alpha':A,'Beta':B,'Gamma':'account.c'}
+        report=t.build_report(cache,roster,now,season_id='s77')
+        row=report['periodos']['semana']['grupos']['todos']['confrontos_cla']
+        self.assertEqual(row['partidas_conhecidas'],2)
+        self.assertEqual(row['partidas_analisadas'],2)
+        self.assertEqual(row['total_eliminacoes'],4)
+        self.assertEqual(row['matadores'][0]['nick'],'Alpha')
+        self.assertEqual(row['matadores'][0]['eliminacoes'],3)
+        self.assertEqual(row['matadores'][0]['vitimas'][0],{'nick':'Beta','eliminacoes':2})
+        self.assertEqual(row['vitimas'][0]['nick'],'Beta')
+        self.assertEqual(row['duplas'][0]['eliminacoes'],2)
+
+    def test_rivalry_backfill_reprocesses_current_season_matches_older_than_30_days(self):
+        now=datetime(2026,12,3,16,tzinfo=timezone.utc)
+        raw={A:t.empty_player(),B:t.empty_player()}
+        record={'id':'old-season-match','at':'2026-09-01T12:00:00Z','mode':'squad-fpp',
+                'status':'normal','season_id':'s88','players':{A:{},B:{}},
+                'telemetria':{'version':t.VERSION,'players':raw}}
+        cache={'partidas':{record['id']:record}}
+        calls=[]
+        def fetch(match,roster):
+            calls.append(match['id'])
+            return {'version':t.VERSION,'players':raw,
+                    'rivalries':[{'killer_account_id':A,'victim_account_id':B}]}
+        report=t.collect_telemetry(cache,{'Alpha':A,'Beta':B},now,fetch=fetch,season_id='s88')
+        self.assertEqual(calls,['old-season-match'])
+        season=report['periodos']['temporada']['grupos']['todos']['confrontos_cla']
+        self.assertEqual(season['partidas_analisadas'],1)
+        self.assertEqual(season['total_eliminacoes'],1)
+
     def test_categories_and_kills(self):
         self.assertEqual(t.weapon_category('WeapWinchester_C'),'sniper')
         self.assertEqual(t.weapon_category('WeapFNFal_C'),'dmr')
@@ -224,4 +273,3 @@ class TelemetryTests(unittest.TestCase):
         self.assertIn('Alien--__--',members)
         self.assertIn('TODDNH0',members)
 if __name__=='__main__': unittest.main()
-
