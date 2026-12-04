@@ -35,16 +35,20 @@ class TelemetryTests(unittest.TestCase):
 
     def test_rivalry_rankings_aggregate_killers_victims_and_coverage(self):
         now=datetime(2026,12,3,16,tzinfo=timezone.utc)
-        def record(mid,players,pairs):
+        def record(mid,players,pairs,enemies):
             raw={aid:t.empty_player() for aid in players}
             return {'id':mid,'at':'2026-12-02T12:00:00Z','mode':'squad-fpp','status':'normal',
                     'season_id':'s77','players':{aid:{} for aid in players},
-                    'telemetria':{'version':t.VERSION,'players':raw,'rivalries':pairs}}
+                    'telemetria':{'version':t.VERSION,'players':raw,'rivalries':pairs,'enemy_kills':enemies}}
         cache={'partidas':{
             'one':record('one',[A,B],[{'killer_account_id':A,'victim_account_id':B},
                                       {'killer_account_id':A,'victim_account_id':B},
-                                      {'killer_account_id':B,'victim_account_id':A}]),
-            'two':record('two',[A,'account.c'],[{'killer_account_id':A,'victim_account_id':'account.c'}])}}
+                                      {'killer_account_id':B,'victim_account_id':A}],
+                         [{'killer_account_id':A,'victim_account_id':'account.enemy.1','victim_nick':'TargetOne'},
+                          {'killer_account_id':A,'victim_account_id':'account.enemy.1','victim_nick':'TargetOne'},
+                          {'killer_account_id':B,'victim_account_id':'account.enemy.2','victim_nick':'TargetTwo'}]),
+            'two':record('two',[A,'account.c'],[{'killer_account_id':A,'victim_account_id':'account.c'}],
+                         [{'killer_account_id':A,'victim_account_id':'account.enemy.1','victim_nick':'TargetOne'}])}}
         roster={'Alpha':A,'Beta':B,'Gamma':'account.c'}
         report=t.build_report(cache,roster,now,season_id='s77')
         row=report['periodos']['semana']['grupos']['todos']['confrontos_cla']
@@ -56,6 +60,14 @@ class TelemetryTests(unittest.TestCase):
         self.assertEqual(row['matadores'][0]['vitimas'][0],{'nick':'Beta','eliminacoes':2})
         self.assertEqual(row['vitimas'][0]['nick'],'Beta')
         self.assertEqual(row['duplas'][0]['eliminacoes'],2)
+        targets=report['periodos']['semana']['grupos']['todos']['alvos_cla']
+        self.assertEqual(targets['partidas_conhecidas'],2)
+        self.assertEqual(targets['partidas_analisadas'],2)
+        self.assertEqual(targets['total_eliminacoes'],4)
+        self.assertEqual(targets['alvos'][0]['nick'],'TargetOne')
+        self.assertEqual(targets['alvos'][0]['eliminacoes'],3)
+        self.assertEqual(targets['alvos'][0]['mais_eliminado_por'][0],{'nick':'Alpha','eliminacoes':3})
+        self.assertEqual(targets['duplas'][0]['eliminacoes'],3)
 
     def test_rivalry_backfill_reprocesses_current_season_matches_older_than_30_days(self):
         now=datetime(2026,12,3,16,tzinfo=timezone.utc)
@@ -68,12 +80,30 @@ class TelemetryTests(unittest.TestCase):
         def fetch(match,roster):
             calls.append(match['id'])
             return {'version':t.VERSION,'players':raw,
-                    'rivalries':[{'killer_account_id':A,'victim_account_id':B}]}
+                    'rivalries':[{'killer_account_id':A,'victim_account_id':B}],
+                    'enemy_kills':[{'killer_account_id':A,'victim_account_id':'account.enemy.1','victim_nick':'TargetOne'}]}
         report=t.collect_telemetry(cache,{'Alpha':A,'Beta':B},now,fetch=fetch,season_id='s88')
         self.assertEqual(calls,['old-season-match'])
         season=report['periodos']['temporada']['grupos']['todos']['confrontos_cla']
         self.assertEqual(season['partidas_analisadas'],1)
         self.assertEqual(season['total_eliminacoes'],1)
+
+    def test_enemy_kills_only_list_named_players_killed_by_clan_members(self):
+        first=kill(sec=30,reason='TorsoShot')
+        first['victim']=char('account.enemy.1',2);first['victim']['name']='TargetOne'
+        duplicate=kill(sec=30,reason='TorsoShot')
+        duplicate['victim']=dict(first['victim'])
+        bot=kill(sec=31,reason='TorsoShot')
+        bot['victim']=char('ai.bot-1',2);bot['victim']['name']='Bot'
+        no_name=kill(sec=32,reason='TorsoShot')
+        no_name['victim']=char('account.enemy.2',2)
+        clan_victim=kill(sec=33,reason='TorsoShot')
+        reverse=event('LogPlayerKillV2',34,killer=char('account.enemy.3',2),victim=char(A,1),
+                      killerDamageInfo={},finishDamageInfo={},attackId=34)
+        enemy_kills=[]
+        t.parse_events(frame([first,duplicate,bot,no_name,clan_victim,reverse]),{A,B},[],enemy_kills)
+        self.assertEqual(enemy_kills,[{'killer_account_id':A,'victim_account_id':'account.enemy.1',
+                                       'victim_nick':'TargetOne'}])
 
     def test_categories_and_kills(self):
         self.assertEqual(t.weapon_category('WeapWinchester_C'),'sniper')

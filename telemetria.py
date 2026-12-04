@@ -70,7 +70,7 @@ def empty_player():
             'usados': dict.fromkeys(('boost','cura','fumaca','granada','kits'), 0),
             'mortes': [], 'vida_baixa_sem_cura_estimada': 0}
 
-def parse_events(events, allowed, rivalry_events=None):
+def parse_events(events, allowed, rivalry_events=None, enemy_kills=None):
     if not isinstance(events, list) or not any(e.get('_T') == 'LogMatchEnd' for e in events):
         raise ValueError('Telemetria incompleta: sem encerramento.')
     rows = {aid: empty_player() for aid in allowed}
@@ -79,6 +79,7 @@ def parse_events(events, allowed, rivalry_events=None):
     warnings = set()
     seen_kills = set()
     rivalry_events = rivalry_events if rivalry_events is not None else []
+    enemy_kills = enemy_kills if enemy_kills is not None else []
     dead = set()
     started = set()
     thrown = set()
@@ -200,10 +201,16 @@ def parse_events(events, allowed, rivalry_events=None):
                 victim_team = victim.get('teamId')
                 team_kill = (killer_team is not None and killer_team == victim_team)
                 valid_kill = not team_kill and kid not in (e.get('teamKillers_AccountId') or []) and not e.get('isSuicide')
-                if (kid in rows and vid in rows and killer_team is not None and victim_team is not None
-                        and killer_team != victim_team and valid_kill):
+                opposing_teams = (killer_team is not None and victim_team is not None
+                                  and killer_team != victim_team)
+                if kid in rows and vid in rows and opposing_teams and valid_kill:
                     rivalry_events.append({'killer_account_id':kid, 'victim_account_id':vid})
                 target_type = kill_target_type(vid) if valid_kill else None
+                victim_name = victim.get('name')
+                if (kid in rows and vid not in rows and opposing_teams and target_type == 'player'
+                        and isinstance(victim_name,str) and victim_name.strip()):
+                    enemy_kills.append({'killer_account_id':kid, 'victim_account_id':vid,
+                                         'victim_nick':victim_name.strip()})
                 if target_type:
                     rows[kid]['kills_' + target_type] += 1
                     if info.get('damageReason') == 'HeadShot':
@@ -251,10 +258,12 @@ def enrich_match(record, roster):
         raise ValueError('Sem asset de telemetria.')
     allowed = set(record['players']) & set(roster)
     rivalry_events = []
-    result = parse_events(download_events(url), allowed, rivalry_events)
+    enemy_kills = []
+    result = parse_events(download_events(url), allowed, rivalry_events, enemy_kills)
     if not allowed.issubset(result):
         raise ValueError('Telemetria sem todos os participantes esperados.')
-    return {'version': VERSION, 'players':result, 'rivalries':rivalry_events}
+    return {'version': VERSION, 'players':result, 'rivalries':rivalry_events,
+            'enemy_kills':enemy_kills}
 
 def collect_telemetry(cache, resolved, now, max_matches=2000, budget_seconds=600, fetch=None, season_id=None):
     roster = {aid:nick for nick,aid in resolved.items()}
@@ -266,14 +275,15 @@ def collect_telemetry(cache, resolved, now, max_matches=2000, budget_seconds=600
         members = set(m.get('players',{})) & set(roster)
         tele = m.get('telemetria',{})
         recent = moment(m['at']) >= now - timedelta(days=30)
-        rivalry_backfill = bool(season_id and m.get('season_id') == season_id
-                                and len(members) >= 2 and not isinstance(tele.get('rivalries'),list))
-        if not (recent or rivalry_backfill):
+        needs_rivalry_data = len(members) >= 2 and not isinstance(tele.get('rivalries'),list)
+        needs_enemy_data = bool(members) and not isinstance(tele.get('enemy_kills'),list)
+        season_backfill = bool(season_id and m.get('season_id') == season_id and members
+                               and (needs_rivalry_data or needs_enemy_data))
+        if not (recent or season_backfill):
             continue
         needs_player_data = (tele.get('version') != VERSION
                              or not members.issubset(tele.get('players',{})))
-        needs_rivalry_data = len(members) >= 2 and not isinstance(tele.get('rivalries'),list)
-        if needs_player_data or needs_rivalry_data:
+        if needs_player_data or needs_rivalry_data or needs_enemy_data:
             candidates.append(m)
     candidates.sort(key=lambda m:m['at'], reverse=True)
     # Reserva trabalho para semanas anteriores: o mês não deve esperar toda a semana.
@@ -313,7 +323,7 @@ def build_report(cache, resolved, now, season_id=None):
     periods = [('semana', current_week), ('mes', month)]
     if season_id:
         periods.append(('temporada', None))
-    result = {'schema_version':4,'season_id':season_id,'updated_at':now.isoformat(),'periodos':{},
+    result = {'schema_version':5,'season_id':season_id,'updated_at':now.isoformat(),'periodos':{},
               'aviso':'Somente partidas oficiais com telemetria recuperada. Cobertura parcial; sem dados não significa zero. Semana de segunda a domingo e mês civil no horário de Brasília. Headshots são abates creditados na cabeça, não todos os tiros na cabeça. Saldos de itens são estimativas, sem certeza de mochila vazia. Munição: coleta observada, sem saldo confiável.'}
     for label,start in periods:
         groups = {}
@@ -322,6 +332,9 @@ def build_report(cache, resolved, now, season_id=None):
             known,covered = 0,0
             rivalry_known,rivalry_covered = 0,0
             rivalry_pairs = {}
+            enemy_known,enemy_covered = 0,0
+            enemy_pairs = {}
+            enemy_names = {}
             before_week = 0
             analyzed_dates = []
             known_dates = []
@@ -336,6 +349,7 @@ def build_report(cache, resolved, now, season_id=None):
                 if not members:
                     continue
                 known += 1
+                enemy_known += 1
                 if len(members) >= 2:
                     rivalry_known += 1
                 known_dates.append(m['at'])
@@ -356,6 +370,19 @@ def build_report(cache, resolved, now, season_id=None):
                             if killer in members and victim in members and killer != victim:
                                 key = (killer,victim)
                                 rivalry_pairs[key] = rivalry_pairs.get(key,0) + 1
+                    enemy_events = tele.get('enemy_kills')
+                    if isinstance(enemy_events,list):
+                        enemy_covered += 1
+                        for event in enemy_events:
+                            killer = event.get('killer_account_id')
+                            victim = event.get('victim_account_id')
+                            nickname = event.get('victim_nick')
+                            if (killer in members and isinstance(victim,str)
+                                    and kill_target_type(victim) == 'player' and victim not in roster
+                                    and isinstance(nickname,str) and nickname.strip()):
+                                enemy_names[victim] = nickname.strip()
+                                key = (killer,victim)
+                                enemy_pairs[key] = enemy_pairs.get(key,0) + 1
                 for aid in members & set(data):
                     p = totals.setdefault(aid, {'nick':roster[aid], 'account_id':aid,'partidas':0,
                         'hs':dict.fromkeys(CATEGORIES,0), 'recorde_hs':0, 'recorde_partida':None,
@@ -414,12 +441,31 @@ def build_report(cache, resolved, now, season_id=None):
                 row['vitimas'].sort(key=lambda item:(-item['eliminacoes'],item['nick'].casefold()))
             for row in vitimas:
                 row['matadores'].sort(key=lambda item:(-item['eliminacoes'],item['nick'].casefold()))
+            enemy_duels = [
+                {'matador_account_id':killer, 'matador':roster[killer],
+                 'vitima_account_id':victim, 'vitima':enemy_names[victim], 'eliminacoes':count}
+                for (killer,victim),count in enemy_pairs.items()
+            ]
+            enemy_duels.sort(key=lambda row:(-row['eliminacoes'],row['vitima'].casefold(),row['matador'].casefold()))
+            target_totals = {}
+            for duel in enemy_duels:
+                victim = duel['vitima_account_id']; killer = duel['matador_account_id']; count = duel['eliminacoes']
+                target_totals.setdefault(victim,{'account_id':victim,'nick':enemy_names[victim],
+                    'eliminacoes':0,'mais_eliminado_por':[]})['eliminacoes'] += count
+                target_totals[victim]['mais_eliminado_por'].append({'nick':roster[killer],'eliminacoes':count})
+            targets = sorted(target_totals.values(),key=lambda row:(-row['eliminacoes'],row['nick'].casefold()))
+            for row in targets:
+                row['mais_eliminado_por'].sort(key=lambda item:(-item['eliminacoes'],item['nick'].casefold()))
             groups[group] = {'partidas_conhecidas':known,'partidas_analisadas':covered,
                              'jogadores':rows,'medalhas':medals,
                              'confrontos_cla':{'partidas_conhecidas':rivalry_known,
                                 'partidas_analisadas':rivalry_covered,
                                 'total_eliminacoes':sum(rivalry_pairs.values()),
                                 'matadores':matadores,'vitimas':vitimas,'duplas':duel_rows},
+                             'alvos_cla':{'partidas_conhecidas':enemy_known,
+                                'partidas_analisadas':enemy_covered,
+                                'total_eliminacoes':sum(enemy_pairs.values()),
+                                'alvos':targets,'duplas':enemy_duels},
                              'partidas_anteriores_semana':before_week,
                              'primeira_partida_analisada':min(analyzed_dates, default=None),
                              'ultima_partida_analisada':max(analyzed_dates, default=None)}
