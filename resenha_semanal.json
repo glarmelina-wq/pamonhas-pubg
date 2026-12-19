@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "fonte": "partidas",
-  "updated_at": "2026-12-19T01:20:48+00:00",
+  "updated_at": "2026-12-19T06:23:35+00:00",
   "inicio_semana": "2026-12-14T00:00:00-03:00",
   "parcial": true,
   "grupos": {
@@ -180,19 +180,19 @@
       {
         "nick": "Mrsumo00",
         "account_id": "account.eebb0703e59f4a88b30d6597fd8f4a97",
-        "partidas": 51,
+        "partidas": 53,
         "raw": {
-          "rideDistance": 151400.82646000004,
+          "rideDistance": 156412.22296000004,
           "teamKills": 0,
           "revives": 25,
-          "timeSurvived": 56484,
-          "heals": 127,
-          "boosts": 195,
-          "walkDistance": 144346.58788000004,
-          "weaponsAcquired": 457,
+          "timeSurvived": 57810,
+          "heals": 134,
+          "boosts": 198,
+          "walkDistance": 147206.67465000003,
+          "weaponsAcquired": 477,
           "longestKill": 476.77972,
-          "kills": 293,
-          "roundsPlayed": 51,
+          "kills": 295,
+          "roundsPlayed": 53,
           "suicides": 1
         }
       },
@@ -275,19 +275,19 @@
       {
         "nick": "Droga-eo-Mineiro",
         "account_id": "account.48a0f801e4374de9989f088b445e9d31",
-        "partidas": 49,
+        "partidas": 55,
         "raw": {
-          "rideDistance": 100104.40797,
+          "rideDistance": 104833.07277,
           "teamKills": 1,
-          "revives": 4,
-          "timeSurvived": 38003,
-          "heals": 110,
-          "boosts": 114,
-          "walkDistance": 85902.90676499999,
-          "weaponsAcquired": 341,
+          "revives": 6,
+          "timeSurvived": 43169,
+          "heals": 125,
+          "boosts": 122,
+          "walkDistance": 101146.47756500001,
+          "weaponsAcquired": 381,
           "longestKill": 366.55487,
-          "kills": 74,
-          "roundsPlayed": 49,
+          "kills": 85,
+          "roundsPlayed": 55,
           "suicides": 1
         }
       },
@@ -332,19 +332,19 @@
       {
         "nick": "ROGER__BR",
         "account_id": "account.47bd9b479ebe4f7da075ccad245a828f",
-        "partidas": 11,
+        "partidas": 12,
         "raw": {
-          "rideDistance": 41054.963500000005,
+          "rideDistance": 46171.38850000001,
           "teamKills": 0,
           "revives": 2,
-          "timeSurvived": 11879,
-          "heals": 26,
-          "boosts": 29,
-          "walkDistance": 27394.377200000003,
-          "weaponsAcquired": 92,
-          "longestKill": 367.41254,
-          "kills": 128,
-          "roundsPlayed": 11,
+          "timeSurvived": 13443,
+          "heals": 27,
+          "boosts": 32,
+          "walkDistance": 31338.019500000002,
+          "weaponsAcquired": 97,
+          "longestKill": 487.3045,
+          "kills": 130,
+          "roundsPlayed": 12,
           "suicides": 2
         }
       },
@@ -484,19 +484,19 @@
       {
         "nick": "CalanguinhoFPS",
         "account_id": "account.9bd078e4cc3943988b165aff1c437533",
-        "partidas": 46,
+        "partidas": 56,
         "raw": {
-          "rideDistance": 28670.77992,
+          "rideDistance": 35537.593120000005,
           "teamKills": 0,
-          "revives": 9,
-          "timeSurvived": 21932,
-          "heals": 90,
-          "boosts": 62,
-          "walkDistance": 49464.37811400001,
-          "weaponsAcquired": 198,
+          "revives": 12,
+          "timeSurvived": 27438,
+          "heals": 114,
+          "boosts": 79,
+          "walkDistance": 63218.75974,
+          "weaponsAcquired": 246,
           "longestKill": 191.71664,
-          "kills": 60,
-          "roundsPlayed": 46,
+          "kills": 79,
+          "roundsPlayed": 56,
           "suicides": 1
         }
       },
@@ -520,21 +520,40 @@
         }
       },
       {
+        "nick": "SailreX",
+        "account_id": "account.927da79266aa48e59d0550e4ef40e100",
+        "partidas": 2,
+        "raw": {
+          "rideDistance": 6187.436,
+          "teamKills": 0,
+          "revives": 0,
+          "timeSurvived": 1891,
+          "heals": 2,
+          "boosts": 8,
+          "walkDistance": 4736.0882,
+          "weaponsAcquired": 13,
+          "longestKill": 189.24937,
+          "kills": 6,
+          "roundsPlayed": 2,
+          "suicides": 0
+        }
+      },
+      {
         "nick": "Pisanoslixo",
         "account_id": "account.6f00dd75aca345d595e05061babc1a1f",
-        "partidas": 44,
+        "partidas": 46,
         "raw": {
           "rideDistance": 69646.96965,
           "teamKills": 1,
           "revives": 13,
-          "timeSurvived": 33958,
+          "timeSurvived": 34282,
           "heals": 69,
-          "boosts": 200,
-          "walkDistance": 83481.32649600001,
-          "weaponsAcquired": 309,
+          "boosts": 202,
+          "walkDistance": 83972.487322,
+          "weaponsAcquired": 314,
           "longestKill": 228.7985,
           "kills": 140,
-          "roundsPlayed": 44,
+          "roundsPlayed": 46,
           "suicides": 1
         }
       },
@@ -733,19 +752,19 @@
       {
         "nick": "Mrsumo00",
         "account_id": "account.eebb0703e59f4a88b30d6597fd8f4a97",
-        "partidas": 45,
+        "partidas": 47,
         "raw": {
-          "rideDistance": 137481.96776000003,
+          "rideDistance": 142493.36426000003,
           "teamKills": 0,
           "revives": 22,
-          "timeSurvived": 50196,
-          "heals": 110,
-          "boosts": 177,
-          "walkDistance": 127335.72634000002,
-          "weaponsAcquired": 411,
+          "timeSurvived": 51522,
+          "heals": 117,
+          "boosts": 180,
+          "walkDistance": 130195.81311000003,
+          "weaponsAcquired": 431,
           "longestKill": 476.77972,
-          "kills": 277,
-          "roundsPlayed": 45,
+          "kills": 279,
+          "roundsPlayed": 47,
           "suicides": 1
         }
       },
@@ -828,19 +847,19 @@
       {
         "nick": "Droga-eo-Mineiro",
         "account_id": "account.48a0f801e4374de9989f088b445e9d31",
-        "partidas": 37,
+        "partidas": 43,
         "raw": {
-          "rideDistance": 70292.79567,
+          "rideDistance": 75021.46047,
           "teamKills": 1,
-          "revives": 2,
-          "timeSurvived": 29619,
-          "heals": 77,
-          "boosts": 91,
-          "walkDistance": 69647.146779,
-          "weaponsAcquired": 259,
+          "revives": 4,
+          "timeSurvived": 34785,
+          "heals": 92,
+          "boosts": 99,
+          "walkDistance": 84890.71757900002,
+          "weaponsAcquired": 299,
           "longestKill": 366.55487,
-          "kills": 69,
-          "roundsPlayed": 37,
+          "kills": 80,
+          "roundsPlayed": 43,
           "suicides": 1
         }
       },
@@ -885,19 +904,19 @@
       {
         "nick": "ROGER__BR",
         "account_id": "account.47bd9b479ebe4f7da075ccad245a828f",
-        "partidas": 11,
+        "partidas": 12,
         "raw": {
-          "rideDistance": 41054.963500000005,
+          "rideDistance": 46171.38850000001,
           "teamKills": 0,
           "revives": 2,
-          "timeSurvived": 11879,
-          "heals": 26,
-          "boosts": 29,
-          "walkDistance": 27394.377200000003,
-          "weaponsAcquired": 92,
-          "longestKill": 367.41254,
-          "kills": 128,
-          "roundsPlayed": 11,
+          "timeSurvived": 13443,
+          "heals": 27,
+          "boosts": 32,
+          "walkDistance": 31338.019500000002,
+          "weaponsAcquired": 97,
+          "longestKill": 487.3045,
+          "kills": 130,
+          "roundsPlayed": 12,
           "suicides": 2
         }
       },
@@ -1071,6 +1090,25 @@
           "roundsPlayed": 3,
           "suicides": 1
         }
+      },
+      {
+        "nick": "SailreX",
+        "account_id": "account.927da79266aa48e59d0550e4ef40e100",
+        "partidas": 2,
+        "raw": {
+          "rideDistance": 6187.436,
+          "teamKills": 0,
+          "revives": 0,
+          "timeSurvived": 1891,
+          "heals": 2,
+          "boosts": 8,
+          "walkDistance": 4736.0882,
+          "weaponsAcquired": 13,
+          "longestKill": 189.24937,
+          "kills": 6,
+          "roundsPlayed": 2,
+          "suicides": 0
+        }
       }
     ],
     "tpp": [
@@ -1096,19 +1134,19 @@
       {
         "nick": "Pisanoslixo",
         "account_id": "account.6f00dd75aca345d595e05061babc1a1f",
-        "partidas": 44,
+        "partidas": 46,
         "raw": {
           "rideDistance": 69646.96965,
           "teamKills": 1,
           "revives": 13,
-          "timeSurvived": 33958,
+          "timeSurvived": 34282,
           "heals": 69,
-          "boosts": 200,
-          "walkDistance": 83481.32649600001,
-          "weaponsAcquired": 309,
+          "boosts": 202,
+          "walkDistance": 83972.487322,
+          "weaponsAcquired": 314,
           "longestKill": 228.7985,
           "kills": 140,
-          "roundsPlayed": 44,
+          "roundsPlayed": 46,
           "suicides": 1
         }
       },
@@ -1191,19 +1229,19 @@
       {
         "nick": "CalanguinhoFPS",
         "account_id": "account.9bd078e4cc3943988b165aff1c437533",
-        "partidas": 43,
+        "partidas": 53,
         "raw": {
-          "rideDistance": 28670.77992,
+          "rideDistance": 35537.593120000005,
           "teamKills": 0,
-          "revives": 7,
-          "timeSurvived": 21283,
-          "heals": 86,
-          "boosts": 62,
-          "walkDistance": 48137.920472000005,
-          "weaponsAcquired": 191,
+          "revives": 10,
+          "timeSurvived": 26789,
+          "heals": 110,
+          "boosts": 79,
+          "walkDistance": 61892.302098,
+          "weaponsAcquired": 239,
           "longestKill": 191.71664,
-          "kills": 59,
-          "roundsPlayed": 43,
+          "kills": 78,
+          "roundsPlayed": 53,
           "suicides": 1
         }
       },
@@ -1440,19 +1478,19 @@
       {
         "nick": "Mrsumo00",
         "account_id": "account.eebb0703e59f4a88b30d6597fd8f4a97",
-        "partidas": 45,
+        "partidas": 46,
         "raw": {
-          "rideDistance": 137481.96776000003,
+          "rideDistance": 142493.36426000003,
           "teamKills": 0,
           "revives": 22,
-          "timeSurvived": 50196,
-          "heals": 110,
-          "boosts": 177,
-          "walkDistance": 127335.72634000002,
-          "weaponsAcquired": 411,
+          "timeSurvived": 51195,
+          "heals": 117,
+          "boosts": 180,
+          "walkDistance": 129442.25244000003,
+          "weaponsAcquired": 423,
           "longestKill": 476.77972,
-          "kills": 277,
-          "roundsPlayed": 45,
+          "kills": 279,
+          "roundsPlayed": 46,
           "suicides": 1
         }
       },
@@ -1535,19 +1573,19 @@
       {
         "nick": "Droga-eo-Mineiro",
         "account_id": "account.48a0f801e4374de9989f088b445e9d31",
-        "partidas": 37,
+        "partidas": 43,
         "raw": {
-          "rideDistance": 70292.79567,
+          "rideDistance": 75021.46047,
           "teamKills": 1,
-          "revives": 2,
-          "timeSurvived": 29619,
-          "heals": 77,
-          "boosts": 91,
-          "walkDistance": 69647.146779,
-          "weaponsAcquired": 259,
+          "revives": 4,
+          "timeSurvived": 34785,
+          "heals": 92,
+          "boosts": 99,
+          "walkDistance": 84890.71757900002,
+          "weaponsAcquired": 299,
           "longestKill": 366.55487,
-          "kills": 69,
-          "roundsPlayed": 37,
+          "kills": 80,
+          "roundsPlayed": 43,
           "suicides": 1
         }
       },
@@ -1592,19 +1630,19 @@
       {
         "nick": "ROGER__BR",
         "account_id": "account.47bd9b479ebe4f7da075ccad245a828f",
-        "partidas": 11,
+        "partidas": 12,
         "raw": {
-          "rideDistance": 41054.963500000005,
+          "rideDistance": 46171.38850000001,
           "teamKills": 0,
           "revives": 2,
-          "timeSurvived": 11879,
-          "heals": 26,
-          "boosts": 29,
-          "walkDistance": 27394.377200000003,
-          "weaponsAcquired": 92,
-          "longestKill": 367.41254,
-          "kills": 128,
-          "roundsPlayed": 11,
+          "timeSurvived": 13443,
+          "heals": 27,
+          "boosts": 32,
+          "walkDistance": 31338.019500000002,
+          "weaponsAcquired": 97,
+          "longestKill": 487.3045,
+          "kills": 130,
+          "roundsPlayed": 12,
           "suicides": 2
         }
       },
@@ -1778,6 +1816,25 @@
           "roundsPlayed": 3,
           "suicides": 1
         }
+      },
+      {
+        "nick": "SailreX",
+        "account_id": "account.927da79266aa48e59d0550e4ef40e100",
+        "partidas": 1,
+        "raw": {
+          "rideDistance": 6187.436,
+          "teamKills": 0,
+          "revives": 0,
+          "timeSurvived": 1564,
+          "heals": 2,
+          "boosts": 8,
+          "walkDistance": 4015.9937,
+          "weaponsAcquired": 6,
+          "longestKill": 189.24937,
+          "kills": 5,
+          "roundsPlayed": 1,
+          "suicides": 0
+        }
       }
     ],
     "duo-fpp": [
@@ -1913,6 +1970,44 @@
           "roundsPlayed": 4,
           "suicides": 0
         }
+      },
+      {
+        "nick": "SailreX",
+        "account_id": "account.927da79266aa48e59d0550e4ef40e100",
+        "partidas": 1,
+        "raw": {
+          "rideDistance": 0,
+          "teamKills": 0,
+          "revives": 0,
+          "timeSurvived": 327,
+          "heals": 0,
+          "boosts": 0,
+          "walkDistance": 720.0945,
+          "weaponsAcquired": 7,
+          "longestKill": 28.626122,
+          "kills": 1,
+          "roundsPlayed": 1,
+          "suicides": 0
+        }
+      },
+      {
+        "nick": "Mrsumo00",
+        "account_id": "account.eebb0703e59f4a88b30d6597fd8f4a97",
+        "partidas": 1,
+        "raw": {
+          "rideDistance": 0,
+          "teamKills": 0,
+          "revives": 0,
+          "timeSurvived": 327,
+          "heals": 0,
+          "boosts": 0,
+          "walkDistance": 753.56067,
+          "weaponsAcquired": 8,
+          "longestKill": 0,
+          "kills": 0,
+          "roundsPlayed": 1,
+          "suicides": 0
+        }
       }
     ],
     "squad": [
@@ -1938,19 +2033,19 @@
       {
         "nick": "Pisanoslixo",
         "account_id": "account.6f00dd75aca345d595e05061babc1a1f",
-        "partidas": 44,
+        "partidas": 46,
         "raw": {
           "rideDistance": 69646.96965,
           "teamKills": 1,
           "revives": 13,
-          "timeSurvived": 33958,
+          "timeSurvived": 34282,
           "heals": 69,
-          "boosts": 200,
-          "walkDistance": 83481.32649600001,
-          "weaponsAcquired": 309,
+          "boosts": 202,
+          "walkDistance": 83972.487322,
+          "weaponsAcquired": 314,
           "longestKill": 228.7985,
           "kills": 140,
-          "roundsPlayed": 44,
+          "roundsPlayed": 46,
           "suicides": 1
         }
       },
@@ -2033,19 +2128,19 @@
       {
         "nick": "CalanguinhoFPS",
         "account_id": "account.9bd078e4cc3943988b165aff1c437533",
-        "partidas": 43,
+        "partidas": 53,
         "raw": {
-          "rideDistance": 28670.77992,
+          "rideDistance": 35537.593120000005,
           "teamKills": 0,
-          "revives": 7,
-          "timeSurvived": 21283,
-          "heals": 86,
-          "boosts": 62,
-          "walkDistance": 48137.920472000005,
-          "weaponsAcquired": 191,
+          "revives": 10,
+          "timeSurvived": 26789,
+          "heals": 110,
+          "boosts": 79,
+          "walkDistance": 61892.302098,
+          "weaponsAcquired": 239,
           "longestKill": 191.71664,
-          "kills": 59,
-          "roundsPlayed": 43,
+          "kills": 78,
+          "roundsPlayed": 53,
           "suicides": 1
         }
       },
@@ -2208,9 +2303,9 @@
       }
     ]
   },
-  "partidas_semana": 413,
-  "partidas_em_cache": 8354,
-  "recuperadas_agora": 31,
+  "partidas_semana": 431,
+  "partidas_em_cache": 8372,
+  "recuperadas_agora": 18,
   "pendentes": 0,
   "falhas_partidas": 0,
   "membros_sem_lista": [],
