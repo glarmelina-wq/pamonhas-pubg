@@ -2,6 +2,1276 @@
   "schema_version": 1,
   "semanas": [
     {
+      "id": "semana:2026-12-14",
+      "fonte": "partidas",
+      "season_id": "partidas-recuperadas",
+      "inicio_semana": "2026-12-14T00:00:00-03:00",
+      "de": "2026-12-14T00:00:00-03:00",
+      "ate": "2026-12-20T23:59:59-03:00",
+      "atualizado_em": "2026-12-21T05:40:45+00:00",
+      "parcial": true,
+      "partidas_recuperadas": 695,
+      "grupos": {
+        "todos": {
+          "kombi": [
+            {
+              "nick": "Rafinha__",
+              "valor": 257510.58632000003,
+              "partidas": 45
+            }
+          ],
+          "amigo": [
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 39
+            },
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 2,
+              "partidas": 73
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "PIGzinn_30fps",
+              "valor": 2,
+              "partidas": 42
+            },
+            {
+              "nick": "gerskol",
+              "valor": 2,
+              "partidas": 34
+            },
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 2,
+              "partidas": 100
+            },
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 39
+            },
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 2,
+              "partidas": 73
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 34,
+              "partidas": 82
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "TODDNH0",
+              "valor": 459.7826086956522,
+              "partidas": 23
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "Alien--__--",
+              "valor": 10.375,
+              "partidas": 16
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "PopMeeN",
+              "valor": 3932.62745,
+              "partidas": 14
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "Bicaleto",
+              "valor": 14.833333333333334,
+              "partidas": 6
+            }
+          ],
+          "sedex": [
+            {
+              "nick": "Burallosh",
+              "valor": 668.1382,
+              "partidas": 64
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 4193.760239124298,
+              "partidas": 82
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Burallosh",
+              "valor": 489,
+              "partidas": 64
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "BrtHunt3r_",
+              "valor": 83,
+              "partidas": 53
+            }
+          ]
+        },
+        "fpp": {
+          "kombi": [
+            {
+              "nick": "Rafinha__",
+              "valor": 250434.92472000004,
+              "partidas": 44
+            }
+          ],
+          "amigo": [
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 36
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "gerskol",
+              "valor": 2,
+              "partidas": 28
+            },
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 2,
+              "partidas": 88
+            },
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 36
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 29,
+              "partidas": 73
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "TODDNH0",
+              "valor": 451.2857142857143,
+              "partidas": 14
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "Alien--__--",
+              "valor": 10.375,
+              "partidas": 16
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "PopMeeN",
+              "valor": 3932.62745,
+              "partidas": 14
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "Bicaleto",
+              "valor": 16.8,
+              "partidas": 5
+            }
+          ],
+          "sedex": [
+            {
+              "nick": "Burallosh",
+              "valor": 668.1382,
+              "partidas": 62
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 3561.612369477749,
+              "partidas": 73
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Burallosh",
+              "valor": 478,
+              "partidas": 62
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "BrtHunt3r_",
+              "valor": 83,
+              "partidas": 53
+            }
+          ]
+        },
+        "tpp": {
+          "kombi": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 95974.49672000001,
+              "partidas": 75
+            }
+          ],
+          "amigo": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 1,
+              "partidas": 75
+            },
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 1,
+              "partidas": 69
+            },
+            {
+              "nick": "robo__GUERREIRO",
+              "valor": 1,
+              "partidas": 16
+            },
+            {
+              "nick": "SailreX",
+              "valor": 1,
+              "partidas": 8
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 2,
+              "partidas": 69
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 23,
+              "partidas": 75
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "robo__GUERREIRO",
+              "valor": 457.875,
+              "partidas": 16
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "SailreX",
+              "valor": 7.25,
+              "partidas": 8
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "gerskol",
+              "valor": 3002.4597200000003,
+              "partidas": 5
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 8.0,
+              "partidas": 9
+            },
+            {
+              "nick": "gerskol",
+              "valor": 8.0,
+              "partidas": 5
+            }
+          ],
+          "sedex": [
+            {
+              "nick": "PIGzinn_30fps",
+              "valor": 391.83752,
+              "partidas": 30
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 1905.068411976099,
+              "partidas": 75
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 120,
+              "partidas": 75
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 78,
+              "partidas": 69
+            }
+          ]
+        },
+        "squad-fpp": {
+          "kombi": [
+            {
+              "nick": "Rafinha__",
+              "valor": 250434.92472000004,
+              "partidas": 44
+            }
+          ],
+          "amigo": [
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 36
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "gerskol",
+              "valor": 2,
+              "partidas": 28
+            },
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 2,
+              "partidas": 85
+            },
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 36
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 29,
+              "partidas": 70
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "TODDNH0",
+              "valor": 451.2857142857143,
+              "partidas": 14
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "Alien--__--",
+              "valor": 9.777777777777779,
+              "partidas": 9
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "PopMeeN",
+              "valor": 3932.62745,
+              "partidas": 14
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "Bicaleto",
+              "valor": 16.8,
+              "partidas": 5
+            }
+          ],
+          "sedex": [
+            {
+              "nick": "Burallosh",
+              "valor": 668.1382,
+              "partidas": 62
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 3341.4388775527477,
+              "partidas": 70
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Burallosh",
+              "valor": 478,
+              "partidas": 62
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "BrtHunt3r_",
+              "valor": 83,
+              "partidas": 53
+            }
+          ]
+        },
+        "duo-fpp": {
+          "kombi": [
+            {
+              "nick": "Padre0027",
+              "valor": 37341.06917,
+              "partidas": 15
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Alien--__--",
+              "valor": 3,
+              "partidas": 7
+            },
+            {
+              "nick": "VoVoGOW",
+              "valor": 3,
+              "partidas": 9
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "julianfps",
+              "valor": 668.25,
+              "partidas": 8
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "To-Brinks",
+              "valor": 11.4,
+              "partidas": 5
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "To-Brinks",
+              "valor": 3458.3779799999998,
+              "partidas": 5
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "To-Brinks",
+              "valor": 14.0,
+              "partidas": 5
+            }
+          ],
+          "sedex": [
+            {
+              "nick": "Alien--__--",
+              "valor": 386.53766,
+              "partidas": 7
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Alien--__--",
+              "valor": 1290.7397473454475,
+              "partidas": 7
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Padre0027",
+              "valor": 98,
+              "partidas": 15
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "VoVoGOW",
+              "valor": 17,
+              "partidas": 9
+            }
+          ]
+        },
+        "squad": {
+          "kombi": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 95974.49672000001,
+              "partidas": 75
+            }
+          ],
+          "amigo": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 1,
+              "partidas": 75
+            },
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 1,
+              "partidas": 69
+            },
+            {
+              "nick": "robo__GUERREIRO",
+              "valor": 1,
+              "partidas": 16
+            },
+            {
+              "nick": "SailreX",
+              "valor": 1,
+              "partidas": 8
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 2,
+              "partidas": 69
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 23,
+              "partidas": 75
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "robo__GUERREIRO",
+              "valor": 457.875,
+              "partidas": 16
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "SailreX",
+              "valor": 7.25,
+              "partidas": 8
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "gerskol",
+              "valor": 3002.4597200000003,
+              "partidas": 5
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 8.0,
+              "partidas": 9
+            },
+            {
+              "nick": "gerskol",
+              "valor": 8.0,
+              "partidas": 5
+            }
+          ],
+          "sedex": [
+            {
+              "nick": "PIGzinn_30fps",
+              "valor": 391.83752,
+              "partidas": 30
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 1905.068411976099,
+              "partidas": 75
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 120,
+              "partidas": 75
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 78,
+              "partidas": 69
+            }
+          ]
+        },
+        "duo": {
+          "kombi": [
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 6480.998,
+              "partidas": 1
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 104.34759348630905,
+              "partidas": 1
+            }
+          ]
+        },
+        "solo-fpp": {},
+        "solo": {
+          "kombi": [
+            {
+              "nick": "gerskol",
+              "valor": 2272.4233,
+              "partidas": 1
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "Bicaleto",
+              "valor": 1,
+              "partidas": 1
+            }
+          ],
+          "sedex": [
+            {
+              "nick": "To-Brinks",
+              "valor": 235.84758,
+              "partidas": 2
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "gerskol",
+              "valor": 74.3345175087452,
+              "partidas": 1
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "To-Brinks",
+              "valor": 5,
+              "partidas": 2
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 1,
+              "partidas": 1
+            },
+            {
+              "nick": "To-Brinks",
+              "valor": 1,
+              "partidas": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "division.bro.official.pc-2018-44:2026-12-14",
+      "season_id": "division.bro.official.pc-2018-44",
+      "inicio_semana": "2026-12-14T00:00:00-03:00",
+      "de": "2026-12-14T05:08:42+00:00",
+      "ate": "2026-12-20T23:37:04+00:00",
+      "parcial": true,
+      "grupos": {
+        "todos": {
+          "kombi": [
+            {
+              "nick": "Rafinha__",
+              "valor": 258569.40399999998,
+              "partidas": 46
+            }
+          ],
+          "amigo": [
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 40
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "gerskol",
+              "valor": 2,
+              "partidas": 35
+            },
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 40
+            },
+            {
+              "nick": "PIGzinn_30fps",
+              "valor": 2,
+              "partidas": 40
+            },
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 2,
+              "partidas": 100
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 34,
+              "partidas": 82
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "TODDNH0",
+              "valor": 454.7391304347826,
+              "partidas": 23
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "Alien--__--",
+              "valor": 10.181818181818182,
+              "partidas": 22
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "PopMeeN",
+              "valor": 3932.624285714285,
+              "partidas": 14
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "To-Brinks",
+              "valor": 17.583333333333332,
+              "partidas": 24
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 4193.760239124298,
+              "partidas": 82
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Burallosh",
+              "valor": 489,
+              "partidas": 64
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "BrtHunt3r_",
+              "valor": 83,
+              "partidas": 53
+            }
+          ]
+        },
+        "fpp": {
+          "kombi": [
+            {
+              "nick": "Rafinha__",
+              "valor": 250435.15000000002,
+              "partidas": 44
+            }
+          ],
+          "amigo": [
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 36
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "gerskol",
+              "valor": 2,
+              "partidas": 28
+            },
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 36
+            },
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 2,
+              "partidas": 88
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 29,
+              "partidas": 73
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "TODDNH0",
+              "valor": 451.07142857142856,
+              "partidas": 14
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "Alien--__--",
+              "valor": 10.375,
+              "partidas": 16
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "PopMeeN",
+              "valor": 3932.624285714285,
+              "partidas": 14
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "Bicaleto",
+              "valor": 24.8,
+              "partidas": 5
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 3561.612369477749,
+              "partidas": 73
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Burallosh",
+              "valor": 478,
+              "partidas": 62
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "BrtHunt3r_",
+              "valor": 83,
+              "partidas": 53
+            }
+          ]
+        },
+        "tpp": {
+          "kombi": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 93043.46999999997,
+              "partidas": 73
+            }
+          ],
+          "amigo": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 1,
+              "partidas": 73
+            },
+            {
+              "nick": "robo__GUERREIRO",
+              "valor": 1,
+              "partidas": 15
+            },
+            {
+              "nick": "SailreX",
+              "valor": 1,
+              "partidas": 8
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 1,
+              "partidas": 67
+            },
+            {
+              "nick": "PIGzinn_30fps",
+              "valor": 1,
+              "partidas": 28
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 22,
+              "partidas": 73
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "robo__GUERREIRO",
+              "valor": 396.53333333333336,
+              "partidas": 15
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "Alien--__--",
+              "valor": 9.666666666666666,
+              "partidas": 6
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "gerskol",
+              "valor": 3173.4486666666658,
+              "partidas": 6
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "Alien--__--",
+              "valor": 14.5,
+              "partidas": 6
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 1905.068411976099,
+              "partidas": 75
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 120,
+              "partidas": 75
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 78,
+              "partidas": 69
+            }
+          ]
+        },
+        "squad-fpp": {
+          "kombi": [
+            {
+              "nick": "Rafinha__",
+              "valor": 250435.15000000002,
+              "partidas": 44
+            }
+          ],
+          "amigo": [
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 36
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "gerskol",
+              "valor": 2,
+              "partidas": 28
+            },
+            {
+              "nick": "ROGER__BR",
+              "valor": 2,
+              "partidas": 36
+            },
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 2,
+              "partidas": 85
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 29,
+              "partidas": 70
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "TODDNH0",
+              "valor": 451.07142857142856,
+              "partidas": 14
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "Alien--__--",
+              "valor": 9.777777777777779,
+              "partidas": 9
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "PopMeeN",
+              "valor": 3932.624285714285,
+              "partidas": 14
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "Bicaleto",
+              "valor": 24.8,
+              "partidas": 5
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Mrsumo00",
+              "valor": 3341.4388775527477,
+              "partidas": 70
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Burallosh",
+              "valor": 478,
+              "partidas": 62
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "BrtHunt3r_",
+              "valor": 83,
+              "partidas": 53
+            }
+          ]
+        },
+        "duo-fpp": {
+          "kombi": [
+            {
+              "nick": "Padre0027",
+              "valor": 37341.06,
+              "partidas": 15
+            }
+          ],
+          "samu": [
+            {
+              "nick": "VoVoGOW",
+              "valor": 3,
+              "partidas": 9
+            },
+            {
+              "nick": "Alien--__--",
+              "valor": 3,
+              "partidas": 7
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "julianfps",
+              "valor": 668.25,
+              "partidas": 8
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "To-Brinks",
+              "valor": 11.4,
+              "partidas": 5
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "To-Brinks",
+              "valor": 3458.3779999999983,
+              "partidas": 5
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "To-Brinks",
+              "valor": 22.8,
+              "partidas": 5
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Alien--__--",
+              "valor": 1290.7397473454475,
+              "partidas": 7
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Padre0027",
+              "valor": 98,
+              "partidas": 15
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "VoVoGOW",
+              "valor": 17,
+              "partidas": 9
+            }
+          ]
+        },
+        "squad": {
+          "kombi": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 93043.46999999997,
+              "partidas": 73
+            }
+          ],
+          "amigo": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 1,
+              "partidas": 73
+            },
+            {
+              "nick": "robo__GUERREIRO",
+              "valor": 1,
+              "partidas": 15
+            },
+            {
+              "nick": "SailreX",
+              "valor": 1,
+              "partidas": 8
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 1,
+              "partidas": 67
+            },
+            {
+              "nick": "PIGzinn_30fps",
+              "valor": 1,
+              "partidas": 28
+            }
+          ],
+          "samu": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 22,
+              "partidas": 73
+            }
+          ],
+          "lobby": [
+            {
+              "nick": "robo__GUERREIRO",
+              "valor": 396.53333333333336,
+              "partidas": 15
+            }
+          ],
+          "farmacia": [
+            {
+              "nick": "Alien--__--",
+              "valor": 9.666666666666666,
+              "partidas": 6
+            }
+          ],
+          "forrest": [
+            {
+              "nick": "gerskol",
+              "valor": 3173.4486666666658,
+              "partidas": 6
+            }
+          ],
+          "lutinho": [
+            {
+              "nick": "Alien--__--",
+              "valor": 14.5,
+              "partidas": 6
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 1905.068411976099,
+              "partidas": 75
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "Pisanoslixo",
+              "valor": 120,
+              "partidas": 75
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "CalanguinhoFPS",
+              "valor": 78,
+              "partidas": 69
+            }
+          ]
+        },
+        "duo": {
+          "kombi": [
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 6480.9983,
+              "partidas": 1
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 104.34759348630905,
+              "partidas": 1
+            }
+          ]
+        },
+        "solo-fpp": {},
+        "solo": {
+          "kombi": [
+            {
+              "nick": "LuleLixxooXandTB",
+              "valor": 9133.333999999999,
+              "partidas": 2
+            }
+          ],
+          "inimigo": [
+            {
+              "nick": "Bicaleto",
+              "valor": 1,
+              "partidas": 1
+            }
+          ],
+          "caneta": [
+            {
+              "nick": "gerskol",
+              "valor": 74.3345175087452,
+              "partidas": 1
+            }
+          ],
+          "botkiller": [
+            {
+              "nick": "To-Brinks",
+              "valor": 5,
+              "partidas": 2
+            }
+          ],
+          "playerkiller": [
+            {
+              "nick": "Droga-eo-Mineiro",
+              "valor": 1,
+              "partidas": 1
+            },
+            {
+              "nick": "To-Brinks",
+              "valor": 1,
+              "partidas": 2
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "semana:2026-12-07",
       "fonte": "partidas",
       "season_id": "partidas-recuperadas",
