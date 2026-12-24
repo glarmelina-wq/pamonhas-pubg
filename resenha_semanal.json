@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "fonte": "partidas",
-  "updated_at": "2026-12-24T01:32:27+00:00",
+  "updated_at": "2026-12-24T08:53:53+00:00",
   "inicio_semana": "2026-12-21T00:00:00-03:00",
   "parcial": true,
   "grupos": {
@@ -9,20 +9,20 @@
       {
         "nick": "BrtHunt3r_",
         "account_id": "account.b84690326eb54029b9f815ca138ee437",
-        "partidas": 24,
+        "partidas": 39,
         "raw": {
-          "rideDistance": 34649.84907,
+          "rideDistance": 51677.11641999999,
           "teamKills": 0,
-          "revives": 12,
-          "timeSurvived": 19336,
-          "heals": 68,
-          "boosts": 74,
-          "walkDistance": 48004.78363,
-          "weaponsAcquired": 216,
+          "revives": 17,
+          "timeSurvived": 29707,
+          "heals": 89,
+          "boosts": 121,
+          "walkDistance": 76649.31693999998,
+          "weaponsAcquired": 344,
           "longestKill": 207.89804,
-          "kills": 187,
-          "roundsPlayed": 24,
-          "suicides": 0
+          "kills": 246,
+          "roundsPlayed": 39,
+          "suicides": 1
         }
       },
       {
@@ -85,19 +85,19 @@
       {
         "nick": "Burallosh",
         "account_id": "account.7e11fc7431c84aaca529e9f96223db78",
-        "partidas": 34,
+        "partidas": 35,
         "raw": {
-          "rideDistance": 72145.53906,
+          "rideDistance": 75799.03486,
           "teamKills": 0,
           "revives": 13,
-          "timeSurvived": 38039,
-          "heals": 73,
-          "boosts": 104,
-          "walkDistance": 97740.60796540002,
-          "weaponsAcquired": 222,
+          "timeSurvived": 39484,
+          "heals": 75,
+          "boosts": 109,
+          "walkDistance": 100892.26446540002,
+          "weaponsAcquired": 230,
           "longestKill": 389.72192,
-          "kills": 237,
-          "roundsPlayed": 34,
+          "kills": 249,
+          "roundsPlayed": 35,
           "suicides": 3
         }
       },
@@ -406,6 +406,25 @@
         }
       },
       {
+        "nick": "ROGER__BR",
+        "account_id": "account.47bd9b479ebe4f7da075ccad245a828f",
+        "partidas": 2,
+        "raw": {
+          "rideDistance": 9678.1992,
+          "teamKills": 0,
+          "revives": 0,
+          "timeSurvived": 2873,
+          "heals": 13,
+          "boosts": 6,
+          "walkDistance": 5627.2654,
+          "weaponsAcquired": 14,
+          "longestKill": 186.81053,
+          "kills": 14,
+          "roundsPlayed": 2,
+          "suicides": 0
+        }
+      },
+      {
         "nick": "99_C4IO",
         "account_id": "account.76042371abd34bd29bae7e2d90f6ba98",
         "partidas": 1,
@@ -429,20 +448,20 @@
       {
         "nick": "BrtHunt3r_",
         "account_id": "account.b84690326eb54029b9f815ca138ee437",
-        "partidas": 24,
+        "partidas": 39,
         "raw": {
-          "rideDistance": 34649.84907,
+          "rideDistance": 51677.11641999999,
           "teamKills": 0,
-          "revives": 12,
-          "timeSurvived": 19336,
-          "heals": 68,
-          "boosts": 74,
-          "walkDistance": 48004.78363,
-          "weaponsAcquired": 216,
+          "revives": 17,
+          "timeSurvived": 29707,
+          "heals": 89,
+          "boosts": 121,
+          "walkDistance": 76649.31693999998,
+          "weaponsAcquired": 344,
           "longestKill": 207.89804,
-          "kills": 187,
-          "roundsPlayed": 24,
-          "suicides": 0
+          "kills": 246,
+          "roundsPlayed": 39,
+          "suicides": 1
         }
       },
       {
@@ -505,19 +524,19 @@
       {
         "nick": "Burallosh",
         "account_id": "account.7e11fc7431c84aaca529e9f96223db78",
-        "partidas": 34,
+        "partidas": 35,
         "raw": {
-          "rideDistance": 72145.53906,
+          "rideDistance": 75799.03486,
           "teamKills": 0,
           "revives": 13,
-          "timeSurvived": 38039,
-          "heals": 73,
-          "boosts": 104,
-          "walkDistance": 97740.60796540002,
-          "weaponsAcquired": 222,
+          "timeSurvived": 39484,
+          "heals": 75,
+          "boosts": 109,
+          "walkDistance": 100892.26446540002,
+          "weaponsAcquired": 230,
           "longestKill": 389.72192,
-          "kills": 237,
-          "roundsPlayed": 34,
+          "kills": 249,
+          "roundsPlayed": 35,
           "suicides": 3
         }
       },
@@ -824,6 +843,25 @@
           "roundsPlayed": 7,
           "suicides": 0
         }
+      },
+      {
+        "nick": "ROGER__BR",
+        "account_id": "account.47bd9b479ebe4f7da075ccad245a828f",
+        "partidas": 2,
+        "raw": {
+          "rideDistance": 9678.1992,
+          "teamKills": 0,
+          "revives": 0,
+          "timeSurvived": 2873,
+          "heals": 13,
+          "boosts": 6,
+          "walkDistance": 5627.2654,
+          "weaponsAcquired": 14,
+          "longestKill": 186.81053,
+          "kills": 14,
+          "roundsPlayed": 2,
+          "suicides": 0
+        }
       }
     ],
     "tpp": [
@@ -927,20 +965,20 @@
       {
         "nick": "BrtHunt3r_",
         "account_id": "account.b84690326eb54029b9f815ca138ee437",
-        "partidas": 24,
+        "partidas": 39,
         "raw": {
-          "rideDistance": 34649.84907,
+          "rideDistance": 51677.11641999999,
           "teamKills": 0,
-          "revives": 12,
-          "timeSurvived": 19336,
-          "heals": 68,
-          "boosts": 74,
-          "walkDistance": 48004.78363,
-          "weaponsAcquired": 216,
+          "revives": 17,
+          "timeSurvived": 29707,
+          "heals": 89,
+          "boosts": 121,
+          "walkDistance": 76649.31693999998,
+          "weaponsAcquired": 344,
           "longestKill": 207.89804,
-          "kills": 187,
-          "roundsPlayed": 24,
-          "suicides": 0
+          "kills": 246,
+          "roundsPlayed": 39,
+          "suicides": 1
         }
       },
       {
@@ -1003,19 +1041,19 @@
       {
         "nick": "Burallosh",
         "account_id": "account.7e11fc7431c84aaca529e9f96223db78",
-        "partidas": 34,
+        "partidas": 35,
         "raw": {
-          "rideDistance": 72145.53906,
+          "rideDistance": 75799.03486,
           "teamKills": 0,
           "revives": 13,
-          "timeSurvived": 38039,
-          "heals": 73,
-          "boosts": 104,
-          "walkDistance": 97740.60796540002,
-          "weaponsAcquired": 222,
+          "timeSurvived": 39484,
+          "heals": 75,
+          "boosts": 109,
+          "walkDistance": 100892.26446540002,
+          "weaponsAcquired": 230,
           "longestKill": 389.72192,
-          "kills": 237,
-          "roundsPlayed": 34,
+          "kills": 249,
+          "roundsPlayed": 35,
           "suicides": 3
         }
       },
@@ -1322,6 +1360,25 @@
           "roundsPlayed": 6,
           "suicides": 0
         }
+      },
+      {
+        "nick": "ROGER__BR",
+        "account_id": "account.47bd9b479ebe4f7da075ccad245a828f",
+        "partidas": 2,
+        "raw": {
+          "rideDistance": 9678.1992,
+          "teamKills": 0,
+          "revives": 0,
+          "timeSurvived": 2873,
+          "heals": 13,
+          "boosts": 6,
+          "walkDistance": 5627.2654,
+          "weaponsAcquired": 14,
+          "longestKill": 186.81053,
+          "kills": 14,
+          "roundsPlayed": 2,
+          "suicides": 0
+        }
       }
     ],
     "duo-fpp": [
@@ -1599,9 +1656,9 @@
       }
     ]
   },
-  "partidas_semana": 247,
-  "partidas_em_cache": 8883,
-  "recuperadas_agora": 13,
+  "partidas_semana": 264,
+  "partidas_em_cache": 8900,
+  "recuperadas_agora": 26,
   "pendentes": 0,
   "falhas_partidas": 0,
   "membros_sem_lista": [],
