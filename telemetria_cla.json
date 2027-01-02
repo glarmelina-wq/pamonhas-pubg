@@ -1,15 +1,15 @@
 {
   "schema_version": 5,
   "season_id": "division.bro.official.pc-2018-44",
-  "updated_at": "2027-01-01T22:48:49+00:00",
+  "updated_at": "2027-01-02T03:32:32+00:00",
   "periodos": {
     "semana": {
       "inicio": "2026-12-28T00:00:00-03:00",
-      "ate": "2027-01-01T22:48:49+00:00",
+      "ate": "2027-01-02T03:32:32+00:00",
       "grupos": {
         "todos": {
-          "partidas_conhecidas": 562,
-          "partidas_analisadas": 562,
+          "partidas_conhecidas": 572,
+          "partidas_analisadas": 572,
           "jogadores": [
             {
               "nick": "Alien--__--",
@@ -3047,7 +3047,7 @@
             {
               "nick": "tematoo",
               "account_id": "account.7cda964932ff4814830bbd59a4dc1a6b",
-              "partidas": 31,
+              "partidas": 32,
               "hs": {
                 "sniper": 10,
                 "dmr": 1,
@@ -3178,12 +3178,12 @@
                 }
               },
               "coletados": {
-                "boost": 152,
-                "cura": 434,
+                "boost": 153,
+                "cura": 435,
                 "fumaca": 71,
-                "granada": 97,
-                "municao": 9143,
-                "kits": 105
+                "granada": 98,
+                "municao": 9203,
+                "kits": 106
               },
               "usados": {
                 "boost": 50,
@@ -3192,13 +3192,13 @@
                 "granada": 61,
                 "kits": 30
               },
-              "mortes": 31,
-              "mortes_validas": 5,
+              "mortes": 33,
+              "mortes_validas": 7,
               "mortes_saldo_zero": {
-                "boost": 1,
-                "cura": 2,
-                "fumaca": 2,
-                "granada": 3
+                "boost": 2,
+                "cura": 3,
+                "fumaca": 4,
+                "granada": 4
               },
               "eventos_inconsistentes": 27,
               "vida_baixa_sem_cura_estimada": 20
@@ -3305,7 +3305,7 @@
             {
               "nick": "TODDNH0",
               "account_id": "account.56b6986a33ea43ee84cea16858513101",
-              "partidas": 35,
+              "partidas": 38,
               "hs": {
                 "sniper": 4,
                 "dmr": 0,
@@ -3388,9 +3388,9 @@
                 },
                 "AK47": {
                   "disparos": 0,
-                  "acertos": 16,
-                  "dano": 432.03600311279297,
-                  "partidas": 4
+                  "acertos": 17,
+                  "dano": 453.63600158691406,
+                  "partidas": 5
                 },
                 "AWM": {
                   "disparos": 0,
@@ -3430,46 +3430,46 @@
                 }
               },
               "coletados": {
-                "boost": 355,
-                "cura": 526,
-                "fumaca": 84,
-                "granada": 143,
-                "municao": 11635,
-                "kits": 141
+                "boost": 359,
+                "cura": 534,
+                "fumaca": 86,
+                "granada": 144,
+                "municao": 11817,
+                "kits": 144
               },
               "usados": {
-                "boost": 95,
-                "cura": 131,
+                "boost": 96,
+                "cura": 136,
                 "fumaca": 18,
                 "granada": 68,
                 "kits": 46
               },
-              "mortes": 36,
-              "mortes_validas": 5,
+              "mortes": 38,
+              "mortes_validas": 7,
               "mortes_saldo_zero": {
-                "boost": 3,
-                "cura": 4,
-                "fumaca": 4,
-                "granada": 5
+                "boost": 4,
+                "cura": 5,
+                "fumaca": 5,
+                "granada": 6
               },
               "eventos_inconsistentes": 30,
-              "vida_baixa_sem_cura_estimada": 26
+              "vida_baixa_sem_cura_estimada": 29
             },
             {
               "nick": "VoVoGOW",
               "account_id": "account.2e97d952620847b686871c6342733de0",
-              "partidas": 15,
+              "partidas": 21,
               "hs": {
-                "sniper": 6,
+                "sniper": 7,
                 "dmr": 0,
                 "outras": 6
               },
               "recorde_hs": 6,
               "recorde_partida": "3efc5a8d-d1a4-477f-a3f5-e18038a359a4",
-              "hs_nao_classificados": 0,
-              "kills_bot": 42,
-              "kills_player": 8,
-              "dano_azul": 100.82551680132747,
+              "hs_nao_classificados": 1,
+              "kills_bot": 50,
+              "kills_player": 14,
+              "dano_azul": 438.2251664213836,
               "dano_queda": 108.47138637304306,
               "mortes_azul": 0,
               "armas": {
@@ -3481,15 +3481,15 @@
                 },
                 "ACE32": {
                   "disparos": 0,
-                  "acertos": 30,
-                  "dano": 711.6204566955566,
-                  "partidas": 7
+                  "acertos": 41,
+                  "dano": 932.040454864502,
+                  "partidas": 10
                 },
                 "M24": {
                   "disparos": 0,
-                  "acertos": 39,
-                  "dano": 1861.1451721191406,
-                  "partidas": 4
+                  "acertos": 57,
+                  "dano": 2692.5118446350098,
+                  "partidas": 5
                 },
                 "Kar98k": {
                   "disparos": 0,
@@ -3499,9 +3499,9 @@
                 },
                 "MP5K": {
                   "disparos": 0,
-                  "acertos": 9,
-                  "dano": 184.99999618530273,
-                  "partidas": 1
+                  "acertos": 14,
+                  "dano": 284.99999809265137,
+                  "partidas": 2
                 },
                 "QBZ95": {
                   "disparos": 0,
@@ -3517,9 +3517,9 @@
                 },
                 "BerylM762": {
                   "disparos": 0,
-                  "acertos": 21,
-                  "dano": 488.25406074523926,
-                  "partidas": 2
+                  "acertos": 39,
+                  "dano": 890.3040609359741,
+                  "partidas": 3
                 },
                 "UMP": {
                   "disparos": 0,
@@ -3532,32 +3532,50 @@
                   "acertos": 24,
                   "dano": 600.0000038146973,
                   "partidas": 1
+                },
+                "VSS": {
+                  "disparos": 0,
+                  "acertos": 1,
+                  "dano": 23.99746322631836,
+                  "partidas": 1
+                },
+                "HK416": {
+                  "disparos": 0,
+                  "acertos": 17,
+                  "dano": 355.1999979019165,
+                  "partidas": 1
+                },
+                "Mk12": {
+                  "disparos": 0,
+                  "acertos": 2,
+                  "dano": 51.476219177246094,
+                  "partidas": 1
                 }
               },
               "coletados": {
-                "boost": 122,
-                "cura": 171,
-                "fumaca": 63,
-                "granada": 65,
-                "municao": 6874,
-                "kits": 85
+                "boost": 161,
+                "cura": 256,
+                "fumaca": 79,
+                "granada": 80,
+                "municao": 9338,
+                "kits": 118
               },
               "usados": {
-                "boost": 44,
-                "cura": 21,
-                "fumaca": 22,
-                "granada": 25,
-                "kits": 17
+                "boost": 59,
+                "cura": 45,
+                "fumaca": 36,
+                "granada": 38,
+                "kits": 27
               },
-              "mortes": 11,
-              "mortes_validas": 0,
+              "mortes": 17,
+              "mortes_validas": 1,
               "mortes_saldo_zero": {
                 "boost": 0,
                 "cura": 0,
                 "fumaca": 0,
                 "granada": 0
               },
-              "eventos_inconsistentes": 14,
+              "eventos_inconsistentes": 19,
               "vida_baixa_sem_cura_estimada": 0
             },
             {
@@ -4124,9 +4142,9 @@
             ]
           },
           "alvos_cla": {
-            "partidas_conhecidas": 562,
-            "partidas_analisadas": 562,
-            "total_eliminacoes": 558,
+            "partidas_conhecidas": 572,
+            "partidas_analisadas": 572,
+            "total_eliminacoes": 564,
             "alvos": [
               {
                 "account_id": "account.5cf60351d9774fa7bdb5ffc39909a67b",
@@ -4518,6 +4536,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "gerskol",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "nick": "Al3nzera",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -7218,6 +7247,17 @@
                 ]
               },
               {
+                "account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "nick": "LucianoLedur",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.0603ed937a874a729af256dc208b2ec8",
                 "nick": "LUCK17009",
                 "eliminacoes": 1,
@@ -9198,6 +9238,17 @@
                 ]
               },
               {
+                "account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "nick": "TheGuii",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.1a7892d6b8f342f8b9d636610f1cb8ae",
                 "nick": "TheLuDarkzera",
                 "eliminacoes": 1,
@@ -9550,6 +9601,17 @@
                 ]
               },
               {
+                "account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "nick": "vulgoLEITAO",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.b826a09b4ea845f6b4e82e16bfc9e8f9",
                 "nick": "vurgin272",
                 "eliminacoes": 1,
@@ -9726,6 +9788,17 @@
                 ]
               },
               {
+                "account_id": "account.892feffd34ed465298268423f35044a9",
+                "nick": "Xhascklov_BR",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.ab31013ed83840ec9cc848bbfdc21d69",
                 "nick": "xibatafina",
                 "eliminacoes": 1,
@@ -9743,6 +9816,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "BrtHunt3r_",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "nick": "XTUDA0",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -10196,6 +10280,13 @@
                 "matador": "gerskol",
                 "vitima_account_id": "account.13f3ca6aa0844163a4f70b69dcb507d3",
                 "vitima": "AdrianoGou",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "vitima": "Al3nzera",
                 "eliminacoes": 1
               },
               {
@@ -11984,6 +12075,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "vitima": "LucianoLedur",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.0603ed937a874a729af256dc208b2ec8",
@@ -13363,6 +13461,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "vitima": "TheGuii",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.9bd078e4cc3943988b165aff1c437533",
                 "matador": "CalanguinhoFPS",
                 "vitima_account_id": "account.1a7892d6b8f342f8b9d636610f1cb8ae",
@@ -13587,6 +13692,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "vitima": "vulgoLEITAO",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.56b6986a33ea43ee84cea16858513101",
                 "matador": "TODDNH0",
                 "vitima_account_id": "account.b826a09b4ea845f6b4e82e16bfc9e8f9",
@@ -13699,6 +13811,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.892feffd34ed465298268423f35044a9",
+                "vitima": "Xhascklov_BR",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.ab31013ed83840ec9cc848bbfdc21d69",
@@ -13710,6 +13829,13 @@
                 "matador": "BrtHunt3r_",
                 "vitima_account_id": "account.675a63fd353e4fb090e2b443b6bcaf96",
                 "vitima": "xPainRTXx-_-",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "vitima": "XTUDA0",
                 "eliminacoes": 1
               },
               {
@@ -13940,11 +14066,11 @@
           },
           "partidas_anteriores_semana": 0,
           "primeira_partida_analisada": "2026-12-28T03:02:23+00:00",
-          "ultima_partida_analisada": "2027-01-01T22:19:27+00:00"
+          "ultima_partida_analisada": "2027-01-02T00:17:22+00:00"
         },
         "fpp": {
-          "partidas_conhecidas": 425,
-          "partidas_analisadas": 425,
+          "partidas_conhecidas": 435,
+          "partidas_analisadas": 435,
           "jogadores": [
             {
               "nick": "Alien--__--",
@@ -16697,7 +16823,7 @@
             {
               "nick": "tematoo",
               "account_id": "account.7cda964932ff4814830bbd59a4dc1a6b",
-              "partidas": 31,
+              "partidas": 32,
               "hs": {
                 "sniper": 10,
                 "dmr": 1,
@@ -16828,12 +16954,12 @@
                 }
               },
               "coletados": {
-                "boost": 152,
-                "cura": 434,
+                "boost": 153,
+                "cura": 435,
                 "fumaca": 71,
-                "granada": 97,
-                "municao": 9143,
-                "kits": 105
+                "granada": 98,
+                "municao": 9203,
+                "kits": 106
               },
               "usados": {
                 "boost": 50,
@@ -16842,13 +16968,13 @@
                 "granada": 61,
                 "kits": 30
               },
-              "mortes": 31,
-              "mortes_validas": 5,
+              "mortes": 33,
+              "mortes_validas": 7,
               "mortes_saldo_zero": {
-                "boost": 1,
-                "cura": 2,
-                "fumaca": 2,
-                "granada": 3
+                "boost": 2,
+                "cura": 3,
+                "fumaca": 4,
+                "granada": 4
               },
               "eventos_inconsistentes": 27,
               "vida_baixa_sem_cura_estimada": 20
@@ -16955,7 +17081,7 @@
             {
               "nick": "TODDNH0",
               "account_id": "account.56b6986a33ea43ee84cea16858513101",
-              "partidas": 28,
+              "partidas": 31,
               "hs": {
                 "sniper": 4,
                 "dmr": 0,
@@ -17068,52 +17194,52 @@
                 },
                 "AK47": {
                   "disparos": 0,
-                  "acertos": 9,
-                  "dano": 256.9509620666504,
-                  "partidas": 2
+                  "acertos": 10,
+                  "dano": 278.5509605407715,
+                  "partidas": 3
                 }
               },
               "coletados": {
-                "boost": 290,
-                "cura": 433,
-                "fumaca": 72,
-                "granada": 121,
-                "municao": 9522,
-                "kits": 114
+                "boost": 294,
+                "cura": 441,
+                "fumaca": 74,
+                "granada": 122,
+                "municao": 9704,
+                "kits": 117
               },
               "usados": {
-                "boost": 80,
-                "cura": 116,
+                "boost": 81,
+                "cura": 121,
                 "fumaca": 16,
                 "granada": 60,
                 "kits": 41
               },
-              "mortes": 29,
-              "mortes_validas": 4,
+              "mortes": 31,
+              "mortes_validas": 6,
               "mortes_saldo_zero": {
-                "boost": 2,
-                "cura": 3,
-                "fumaca": 3,
-                "granada": 4
+                "boost": 3,
+                "cura": 4,
+                "fumaca": 4,
+                "granada": 5
               },
               "eventos_inconsistentes": 24,
-              "vida_baixa_sem_cura_estimada": 21
+              "vida_baixa_sem_cura_estimada": 24
             },
             {
               "nick": "VoVoGOW",
               "account_id": "account.2e97d952620847b686871c6342733de0",
-              "partidas": 15,
+              "partidas": 21,
               "hs": {
-                "sniper": 6,
+                "sniper": 7,
                 "dmr": 0,
                 "outras": 6
               },
               "recorde_hs": 6,
               "recorde_partida": "3efc5a8d-d1a4-477f-a3f5-e18038a359a4",
-              "hs_nao_classificados": 0,
-              "kills_bot": 42,
-              "kills_player": 8,
-              "dano_azul": 100.82551680132747,
+              "hs_nao_classificados": 1,
+              "kills_bot": 50,
+              "kills_player": 14,
+              "dano_azul": 438.2251664213836,
               "dano_queda": 108.47138637304306,
               "mortes_azul": 0,
               "armas": {
@@ -17125,15 +17251,15 @@
                 },
                 "ACE32": {
                   "disparos": 0,
-                  "acertos": 30,
-                  "dano": 711.6204566955566,
-                  "partidas": 7
+                  "acertos": 41,
+                  "dano": 932.040454864502,
+                  "partidas": 10
                 },
                 "M24": {
                   "disparos": 0,
-                  "acertos": 39,
-                  "dano": 1861.1451721191406,
-                  "partidas": 4
+                  "acertos": 57,
+                  "dano": 2692.5118446350098,
+                  "partidas": 5
                 },
                 "Kar98k": {
                   "disparos": 0,
@@ -17143,9 +17269,9 @@
                 },
                 "MP5K": {
                   "disparos": 0,
-                  "acertos": 9,
-                  "dano": 184.99999618530273,
-                  "partidas": 1
+                  "acertos": 14,
+                  "dano": 284.99999809265137,
+                  "partidas": 2
                 },
                 "QBZ95": {
                   "disparos": 0,
@@ -17161,9 +17287,9 @@
                 },
                 "BerylM762": {
                   "disparos": 0,
-                  "acertos": 21,
-                  "dano": 488.25406074523926,
-                  "partidas": 2
+                  "acertos": 39,
+                  "dano": 890.3040609359741,
+                  "partidas": 3
                 },
                 "UMP": {
                   "disparos": 0,
@@ -17176,32 +17302,50 @@
                   "acertos": 24,
                   "dano": 600.0000038146973,
                   "partidas": 1
+                },
+                "VSS": {
+                  "disparos": 0,
+                  "acertos": 1,
+                  "dano": 23.99746322631836,
+                  "partidas": 1
+                },
+                "HK416": {
+                  "disparos": 0,
+                  "acertos": 17,
+                  "dano": 355.1999979019165,
+                  "partidas": 1
+                },
+                "Mk12": {
+                  "disparos": 0,
+                  "acertos": 2,
+                  "dano": 51.476219177246094,
+                  "partidas": 1
                 }
               },
               "coletados": {
-                "boost": 122,
-                "cura": 171,
-                "fumaca": 63,
-                "granada": 65,
-                "municao": 6874,
-                "kits": 85
+                "boost": 161,
+                "cura": 256,
+                "fumaca": 79,
+                "granada": 80,
+                "municao": 9338,
+                "kits": 118
               },
               "usados": {
-                "boost": 44,
-                "cura": 21,
-                "fumaca": 22,
-                "granada": 25,
-                "kits": 17
+                "boost": 59,
+                "cura": 45,
+                "fumaca": 36,
+                "granada": 38,
+                "kits": 27
               },
-              "mortes": 11,
-              "mortes_validas": 0,
+              "mortes": 17,
+              "mortes_validas": 1,
               "mortes_saldo_zero": {
                 "boost": 0,
                 "cura": 0,
                 "fumaca": 0,
                 "granada": 0
               },
-              "eventos_inconsistentes": 14,
+              "eventos_inconsistentes": 19,
               "vida_baixa_sem_cura_estimada": 0
             },
             {
@@ -17768,9 +17912,9 @@
             ]
           },
           "alvos_cla": {
-            "partidas_conhecidas": 425,
-            "partidas_analisadas": 425,
-            "total_eliminacoes": 424,
+            "partidas_conhecidas": 435,
+            "partidas_analisadas": 435,
+            "total_eliminacoes": 430,
             "alvos": [
               {
                 "account_id": "account.5cf60351d9774fa7bdb5ffc39909a67b",
@@ -18162,6 +18306,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "gerskol",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "nick": "Al3nzera",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -20059,6 +20214,17 @@
                 ]
               },
               {
+                "account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "nick": "LucianoLedur",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.0603ed937a874a729af256dc208b2ec8",
                 "nick": "LUCK17009",
                 "eliminacoes": 1,
@@ -21632,6 +21798,17 @@
                 ]
               },
               {
+                "account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "nick": "TheGuii",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.1a7892d6b8f342f8b9d636610f1cb8ae",
                 "nick": "TheLuDarkzera",
                 "eliminacoes": 1,
@@ -21918,6 +22095,17 @@
                 ]
               },
               {
+                "account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "nick": "vulgoLEITAO",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.b826a09b4ea845f6b4e82e16bfc9e8f9",
                 "nick": "vurgin272",
                 "eliminacoes": 1,
@@ -22050,6 +22238,17 @@
                 ]
               },
               {
+                "account_id": "account.892feffd34ed465298268423f35044a9",
+                "nick": "Xhascklov_BR",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.ab31013ed83840ec9cc848bbfdc21d69",
                 "nick": "xibatafina",
                 "eliminacoes": 1,
@@ -22067,6 +22266,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "BrtHunt3r_",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "nick": "XTUDA0",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -22366,6 +22576,13 @@
                 "matador": "gerskol",
                 "vitima_account_id": "account.13f3ca6aa0844163a4f70b69dcb507d3",
                 "vitima": "AdrianoGou",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "vitima": "Al3nzera",
                 "eliminacoes": 1
               },
               {
@@ -23643,6 +23860,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "vitima": "LucianoLedur",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.0603ed937a874a729af256dc208b2ec8",
@@ -24763,6 +24987,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "vitima": "TheGuii",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.9bd078e4cc3943988b165aff1c437533",
                 "matador": "CalanguinhoFPS",
                 "vitima_account_id": "account.1a7892d6b8f342f8b9d636610f1cb8ae",
@@ -24945,6 +25176,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "vitima": "vulgoLEITAO",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.56b6986a33ea43ee84cea16858513101",
                 "matador": "TODDNH0",
                 "vitima_account_id": "account.b826a09b4ea845f6b4e82e16bfc9e8f9",
@@ -25029,6 +25267,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.892feffd34ed465298268423f35044a9",
+                "vitima": "Xhascklov_BR",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.ab31013ed83840ec9cc848bbfdc21d69",
@@ -25040,6 +25285,13 @@
                 "matador": "BrtHunt3r_",
                 "vitima_account_id": "account.675a63fd353e4fb090e2b443b6bcaf96",
                 "vitima": "xPainRTXx-_-",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "vitima": "XTUDA0",
                 "eliminacoes": 1
               },
               {
@@ -25172,7 +25424,7 @@
           },
           "partidas_anteriores_semana": 0,
           "primeira_partida_analisada": "2026-12-28T03:02:23+00:00",
-          "ultima_partida_analisada": "2027-01-01T22:17:17+00:00"
+          "ultima_partida_analisada": "2027-01-02T00:17:22+00:00"
         },
         "tpp": {
           "partidas_conhecidas": 134,
@@ -28846,8 +29098,8 @@
           "ultima_partida_analisada": "2027-01-01T22:19:27+00:00"
         },
         "squad-fpp": {
-          "partidas_conhecidas": 398,
-          "partidas_analisadas": 398,
+          "partidas_conhecidas": 408,
+          "partidas_analisadas": 408,
           "jogadores": [
             {
               "nick": "Alien--__--",
@@ -31516,7 +31768,7 @@
             {
               "nick": "tematoo",
               "account_id": "account.7cda964932ff4814830bbd59a4dc1a6b",
-              "partidas": 31,
+              "partidas": 32,
               "hs": {
                 "sniper": 10,
                 "dmr": 1,
@@ -31647,12 +31899,12 @@
                 }
               },
               "coletados": {
-                "boost": 152,
-                "cura": 434,
+                "boost": 153,
+                "cura": 435,
                 "fumaca": 71,
-                "granada": 97,
-                "municao": 9143,
-                "kits": 105
+                "granada": 98,
+                "municao": 9203,
+                "kits": 106
               },
               "usados": {
                 "boost": 50,
@@ -31661,13 +31913,13 @@
                 "granada": 61,
                 "kits": 30
               },
-              "mortes": 31,
-              "mortes_validas": 5,
+              "mortes": 33,
+              "mortes_validas": 7,
               "mortes_saldo_zero": {
-                "boost": 1,
-                "cura": 2,
-                "fumaca": 2,
-                "granada": 3
+                "boost": 2,
+                "cura": 3,
+                "fumaca": 4,
+                "granada": 4
               },
               "eventos_inconsistentes": 27,
               "vida_baixa_sem_cura_estimada": 20
@@ -31774,7 +32026,7 @@
             {
               "nick": "TODDNH0",
               "account_id": "account.56b6986a33ea43ee84cea16858513101",
-              "partidas": 27,
+              "partidas": 30,
               "hs": {
                 "sniper": 3,
                 "dmr": 0,
@@ -31881,52 +32133,52 @@
                 },
                 "AK47": {
                   "disparos": 0,
-                  "acertos": 9,
-                  "dano": 256.9509620666504,
-                  "partidas": 2
+                  "acertos": 10,
+                  "dano": 278.5509605407715,
+                  "partidas": 3
                 }
               },
               "coletados": {
-                "boost": 272,
-                "cura": 416,
-                "fumaca": 65,
-                "granada": 109,
-                "municao": 9162,
-                "kits": 107
+                "boost": 276,
+                "cura": 424,
+                "fumaca": 67,
+                "granada": 110,
+                "municao": 9344,
+                "kits": 110
               },
               "usados": {
-                "boost": 73,
-                "cura": 107,
+                "boost": 74,
+                "cura": 112,
                 "fumaca": 14,
                 "granada": 53,
                 "kits": 36
               },
-              "mortes": 28,
-              "mortes_validas": 4,
+              "mortes": 30,
+              "mortes_validas": 6,
               "mortes_saldo_zero": {
-                "boost": 2,
-                "cura": 3,
-                "fumaca": 3,
-                "granada": 4
+                "boost": 3,
+                "cura": 4,
+                "fumaca": 4,
+                "granada": 5
               },
               "eventos_inconsistentes": 23,
-              "vida_baixa_sem_cura_estimada": 21
+              "vida_baixa_sem_cura_estimada": 24
             },
             {
               "nick": "VoVoGOW",
               "account_id": "account.2e97d952620847b686871c6342733de0",
-              "partidas": 15,
+              "partidas": 21,
               "hs": {
-                "sniper": 6,
+                "sniper": 7,
                 "dmr": 0,
                 "outras": 6
               },
               "recorde_hs": 6,
               "recorde_partida": "3efc5a8d-d1a4-477f-a3f5-e18038a359a4",
-              "hs_nao_classificados": 0,
-              "kills_bot": 42,
-              "kills_player": 8,
-              "dano_azul": 100.82551680132747,
+              "hs_nao_classificados": 1,
+              "kills_bot": 50,
+              "kills_player": 14,
+              "dano_azul": 438.2251664213836,
               "dano_queda": 108.47138637304306,
               "mortes_azul": 0,
               "armas": {
@@ -31938,15 +32190,15 @@
                 },
                 "ACE32": {
                   "disparos": 0,
-                  "acertos": 30,
-                  "dano": 711.6204566955566,
-                  "partidas": 7
+                  "acertos": 41,
+                  "dano": 932.040454864502,
+                  "partidas": 10
                 },
                 "M24": {
                   "disparos": 0,
-                  "acertos": 39,
-                  "dano": 1861.1451721191406,
-                  "partidas": 4
+                  "acertos": 57,
+                  "dano": 2692.5118446350098,
+                  "partidas": 5
                 },
                 "Kar98k": {
                   "disparos": 0,
@@ -31956,9 +32208,9 @@
                 },
                 "MP5K": {
                   "disparos": 0,
-                  "acertos": 9,
-                  "dano": 184.99999618530273,
-                  "partidas": 1
+                  "acertos": 14,
+                  "dano": 284.99999809265137,
+                  "partidas": 2
                 },
                 "QBZ95": {
                   "disparos": 0,
@@ -31974,9 +32226,9 @@
                 },
                 "BerylM762": {
                   "disparos": 0,
-                  "acertos": 21,
-                  "dano": 488.25406074523926,
-                  "partidas": 2
+                  "acertos": 39,
+                  "dano": 890.3040609359741,
+                  "partidas": 3
                 },
                 "UMP": {
                   "disparos": 0,
@@ -31989,32 +32241,50 @@
                   "acertos": 24,
                   "dano": 600.0000038146973,
                   "partidas": 1
+                },
+                "VSS": {
+                  "disparos": 0,
+                  "acertos": 1,
+                  "dano": 23.99746322631836,
+                  "partidas": 1
+                },
+                "HK416": {
+                  "disparos": 0,
+                  "acertos": 17,
+                  "dano": 355.1999979019165,
+                  "partidas": 1
+                },
+                "Mk12": {
+                  "disparos": 0,
+                  "acertos": 2,
+                  "dano": 51.476219177246094,
+                  "partidas": 1
                 }
               },
               "coletados": {
-                "boost": 122,
-                "cura": 171,
-                "fumaca": 63,
-                "granada": 65,
-                "municao": 6874,
-                "kits": 85
+                "boost": 161,
+                "cura": 256,
+                "fumaca": 79,
+                "granada": 80,
+                "municao": 9338,
+                "kits": 118
               },
               "usados": {
-                "boost": 44,
-                "cura": 21,
-                "fumaca": 22,
-                "granada": 25,
-                "kits": 17
+                "boost": 59,
+                "cura": 45,
+                "fumaca": 36,
+                "granada": 38,
+                "kits": 27
               },
-              "mortes": 11,
-              "mortes_validas": 0,
+              "mortes": 17,
+              "mortes_validas": 1,
               "mortes_saldo_zero": {
                 "boost": 0,
                 "cura": 0,
                 "fumaca": 0,
                 "granada": 0
               },
-              "eventos_inconsistentes": 14,
+              "eventos_inconsistentes": 19,
               "vida_baixa_sem_cura_estimada": 0
             },
             {
@@ -32581,9 +32851,9 @@
             ]
           },
           "alvos_cla": {
-            "partidas_conhecidas": 398,
-            "partidas_analisadas": 398,
-            "total_eliminacoes": 395,
+            "partidas_conhecidas": 408,
+            "partidas_analisadas": 408,
+            "total_eliminacoes": 401,
             "alvos": [
               {
                 "account_id": "account.5cf60351d9774fa7bdb5ffc39909a67b",
@@ -32953,6 +33223,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "Droga-eo-Mineiro",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "nick": "Al3nzera",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -34641,6 +34922,17 @@
                 ]
               },
               {
+                "account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "nick": "LucianoLedur",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.0603ed937a874a729af256dc208b2ec8",
                 "nick": "LUCK17009",
                 "eliminacoes": 1,
@@ -36159,6 +36451,17 @@
                 ]
               },
               {
+                "account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "nick": "TheGuii",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.1a7892d6b8f342f8b9d636610f1cb8ae",
                 "nick": "TheLuDarkzera",
                 "eliminacoes": 1,
@@ -36423,6 +36726,17 @@
                 ]
               },
               {
+                "account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "nick": "vulgoLEITAO",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.b826a09b4ea845f6b4e82e16bfc9e8f9",
                 "nick": "vurgin272",
                 "eliminacoes": 1,
@@ -36555,6 +36869,17 @@
                 ]
               },
               {
+                "account_id": "account.892feffd34ed465298268423f35044a9",
+                "nick": "Xhascklov_BR",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.ab31013ed83840ec9cc848bbfdc21d69",
                 "nick": "xibatafina",
                 "eliminacoes": 1,
@@ -36572,6 +36897,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "BrtHunt3r_",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "nick": "XTUDA0",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -36857,6 +37193,13 @@
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.001d875725644fa0bfcf11e65f8d794c",
                 "vitima": "ABA6618",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "vitima": "Al3nzera",
                 "eliminacoes": 1
               },
               {
@@ -38001,6 +38344,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "vitima": "LucianoLedur",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.0603ed937a874a729af256dc208b2ec8",
@@ -39086,6 +39436,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "vitima": "TheGuii",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.9bd078e4cc3943988b165aff1c437533",
                 "matador": "CalanguinhoFPS",
                 "vitima_account_id": "account.1a7892d6b8f342f8b9d636610f1cb8ae",
@@ -39254,6 +39611,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "vitima": "vulgoLEITAO",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.56b6986a33ea43ee84cea16858513101",
                 "matador": "TODDNH0",
                 "vitima_account_id": "account.b826a09b4ea845f6b4e82e16bfc9e8f9",
@@ -39338,6 +39702,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.892feffd34ed465298268423f35044a9",
+                "vitima": "Xhascklov_BR",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.ab31013ed83840ec9cc848bbfdc21d69",
@@ -39349,6 +39720,13 @@
                 "matador": "BrtHunt3r_",
                 "vitima_account_id": "account.675a63fd353e4fb090e2b443b6bcaf96",
                 "vitima": "xPainRTXx-_-",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "vitima": "XTUDA0",
                 "eliminacoes": 1
               },
               {
@@ -39481,7 +39859,7 @@
           },
           "partidas_anteriores_semana": 0,
           "primeira_partida_analisada": "2026-12-28T03:02:23+00:00",
-          "ultima_partida_analisada": "2027-01-01T22:17:17+00:00"
+          "ultima_partida_analisada": "2027-01-02T00:17:22+00:00"
         },
         "duo-fpp": {
           "partidas_conhecidas": 27,
@@ -44678,11 +45056,11 @@
     },
     "mes": {
       "inicio": "2027-01-01T00:00:00-03:00",
-      "ate": "2027-01-01T22:48:49+00:00",
+      "ate": "2027-01-02T03:32:32+00:00",
       "grupos": {
         "todos": {
-          "partidas_conhecidas": 102,
-          "partidas_analisadas": 102,
+          "partidas_conhecidas": 112,
+          "partidas_analisadas": 112,
           "jogadores": [
             {
               "nick": "Alien--__--",
@@ -45863,7 +46241,7 @@
             {
               "nick": "tematoo",
               "account_id": "account.7cda964932ff4814830bbd59a4dc1a6b",
-              "partidas": 7,
+              "partidas": 8,
               "hs": {
                 "sniper": 1,
                 "dmr": 1,
@@ -45934,12 +46312,12 @@
                 }
               },
               "coletados": {
-                "boost": 36,
-                "cura": 111,
+                "boost": 37,
+                "cura": 112,
                 "fumaca": 18,
-                "granada": 29,
-                "municao": 2048,
-                "kits": 22
+                "granada": 30,
+                "municao": 2108,
+                "kits": 23
               },
               "usados": {
                 "boost": 17,
@@ -45948,46 +46326,97 @@
                 "granada": 16,
                 "kits": 6
               },
-              "mortes": 7,
-              "mortes_validas": 3,
+              "mortes": 9,
+              "mortes_validas": 5,
               "mortes_saldo_zero": {
-                "boost": 1,
-                "cura": 1,
-                "fumaca": 1,
-                "granada": 2
+                "boost": 2,
+                "cura": 2,
+                "fumaca": 3,
+                "granada": 3
               },
               "eventos_inconsistentes": 5,
               "vida_baixa_sem_cura_estimada": 1
             },
             {
-              "nick": "VoVoGOW",
-              "account_id": "account.2e97d952620847b686871c6342733de0",
+              "nick": "TODDNH0",
+              "account_id": "account.56b6986a33ea43ee84cea16858513101",
               "partidas": 3,
               "hs": {
-                "sniper": 6,
+                "sniper": 0,
+                "dmr": 0,
+                "outras": 0
+              },
+              "recorde_hs": 0,
+              "recorde_partida": null,
+              "hs_nao_classificados": 0,
+              "kills_bot": 0,
+              "kills_player": 0,
+              "dano_azul": 0,
+              "dano_queda": 0,
+              "mortes_azul": 0,
+              "armas": {
+                "AK47": {
+                  "disparos": 0,
+                  "acertos": 1,
+                  "dano": 21.599998474121094,
+                  "partidas": 1
+                }
+              },
+              "coletados": {
+                "boost": 4,
+                "cura": 8,
+                "fumaca": 2,
+                "granada": 1,
+                "municao": 182,
+                "kits": 3
+              },
+              "usados": {
+                "boost": 1,
+                "cura": 5,
+                "fumaca": 0,
+                "granada": 0,
+                "kits": 0
+              },
+              "mortes": 2,
+              "mortes_validas": 2,
+              "mortes_saldo_zero": {
+                "boost": 1,
+                "cura": 1,
+                "fumaca": 1,
+                "granada": 1
+              },
+              "eventos_inconsistentes": 0,
+              "vida_baixa_sem_cura_estimada": 3
+            },
+            {
+              "nick": "VoVoGOW",
+              "account_id": "account.2e97d952620847b686871c6342733de0",
+              "partidas": 9,
+              "hs": {
+                "sniper": 7,
                 "dmr": 0,
                 "outras": 5
               },
               "recorde_hs": 6,
               "recorde_partida": "3efc5a8d-d1a4-477f-a3f5-e18038a359a4",
-              "hs_nao_classificados": 0,
-              "kills_bot": 35,
-              "kills_player": 0,
-              "dano_azul": 0,
+              "hs_nao_classificados": 1,
+              "kills_bot": 43,
+              "kills_player": 6,
+              "dano_azul": 337.39964962005615,
               "dano_queda": 7.598485946655273,
               "mortes_azul": 0,
               "armas": {
                 "BerylM762": {
                   "disparos": 0,
-                  "acertos": 21,
-                  "dano": 488.25406074523926,
-                  "partidas": 2
+                  "acertos": 39,
+                  "dano": 890.3040609359741,
+                  "partidas": 3
                 },
                 "M24": {
                   "disparos": 0,
-                  "acertos": 34,
-                  "dano": 1593.795181274414,
-                  "partidas": 2
+                  "acertos": 52,
+                  "dano": 2425.161853790283,
+                  "partidas": 3
                 },
                 "UMP": {
                   "disparos": 0,
@@ -46006,32 +46435,62 @@
                   "acertos": 11,
                   "dano": 584.7340545654297,
                   "partidas": 1
+                },
+                "ACE32": {
+                  "disparos": 0,
+                  "acertos": 11,
+                  "dano": 220.4199981689453,
+                  "partidas": 3
+                },
+                "VSS": {
+                  "disparos": 0,
+                  "acertos": 1,
+                  "dano": 23.99746322631836,
+                  "partidas": 1
+                },
+                "MP5K": {
+                  "disparos": 0,
+                  "acertos": 5,
+                  "dano": 100.00000190734863,
+                  "partidas": 1
+                },
+                "HK416": {
+                  "disparos": 0,
+                  "acertos": 17,
+                  "dano": 355.1999979019165,
+                  "partidas": 1
+                },
+                "Mk12": {
+                  "disparos": 0,
+                  "acertos": 2,
+                  "dano": 51.476219177246094,
+                  "partidas": 1
                 }
               },
               "coletados": {
-                "boost": 11,
-                "cura": 37,
-                "fumaca": 15,
-                "granada": 9,
-                "municao": 1449,
-                "kits": 17
+                "boost": 50,
+                "cura": 122,
+                "fumaca": 31,
+                "granada": 24,
+                "municao": 3913,
+                "kits": 50
               },
               "usados": {
-                "boost": 9,
-                "cura": 4,
-                "fumaca": 8,
-                "granada": 4,
-                "kits": 3
+                "boost": 24,
+                "cura": 28,
+                "fumaca": 22,
+                "granada": 17,
+                "kits": 13
               },
-              "mortes": 2,
-              "mortes_validas": 0,
+              "mortes": 8,
+              "mortes_validas": 1,
               "mortes_saldo_zero": {
                 "boost": 0,
                 "cura": 0,
                 "fumaca": 0,
                 "granada": 0
               },
-              "eventos_inconsistentes": 3,
+              "eventos_inconsistentes": 8,
               "vida_baixa_sem_cura_estimada": 0
             },
             {
@@ -46174,10 +46633,21 @@
             ]
           },
           "alvos_cla": {
-            "partidas_conhecidas": 102,
-            "partidas_analisadas": 102,
-            "total_eliminacoes": 81,
+            "partidas_conhecidas": 112,
+            "partidas_analisadas": 112,
+            "total_eliminacoes": 87,
             "alvos": [
+              {
+                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "nick": "Al3nzera",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
               {
                 "account_id": "account.4cd48f6ea5c74f76a8c1a75ad909df79",
                 "nick": "BeBessi",
@@ -46652,6 +47122,17 @@
                 ]
               },
               {
+                "account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "nick": "LucianoLedur",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.cdec35c03e804556bb135a0f91b11635",
                 "nick": "lvunlindner",
                 "eliminacoes": 1,
@@ -46916,6 +47397,17 @@
                 ]
               },
               {
+                "account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "nick": "TheGuii",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.f7ad532548284bc691ae54da97dbab35",
                 "nick": "ThePlayer2x",
                 "eliminacoes": 1,
@@ -46944,6 +47436,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "Droga-eo-Mineiro",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "nick": "vulgoLEITAO",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -46982,12 +47485,34 @@
                 ]
               },
               {
+                "account_id": "account.892feffd34ed465298268423f35044a9",
+                "nick": "Xhascklov_BR",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.675a63fd353e4fb090e2b443b6bcaf96",
                 "nick": "xPainRTXx-_-",
                 "eliminacoes": 1,
                 "mais_eliminado_por": [
                   {
                     "nick": "BrtHunt3r_",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "nick": "XTUDA0",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -47071,6 +47596,13 @@
               }
             ],
             "duplas": [
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "vitima": "Al3nzera",
+                "eliminacoes": 1
+              },
               {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
@@ -47373,6 +47905,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "vitima": "LucianoLedur",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.cdec35c03e804556bb135a0f91b11635",
@@ -47541,6 +48080,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "vitima": "TheGuii",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.927da79266aa48e59d0550e4ef40e100",
                 "matador": "SailreX",
                 "vitima_account_id": "account.f7ad532548284bc691ae54da97dbab35",
@@ -47559,6 +48105,13 @@
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.d9948a00946644e9842d815d3829510d",
                 "vitima": "ViniMalvadezzaa",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "vitima": "vulgoLEITAO",
                 "eliminacoes": 1
               },
               {
@@ -47583,10 +48136,24 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.892feffd34ed465298268423f35044a9",
+                "vitima": "Xhascklov_BR",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.b84690326eb54029b9f815ca138ee437",
                 "matador": "BrtHunt3r_",
                 "vitima_account_id": "account.675a63fd353e4fb090e2b443b6bcaf96",
                 "vitima": "xPainRTXx-_-",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "vitima": "XTUDA0",
                 "eliminacoes": 1
               },
               {
@@ -47642,11 +48209,11 @@
           },
           "partidas_anteriores_semana": 0,
           "primeira_partida_analisada": "2027-01-01T03:38:35+00:00",
-          "ultima_partida_analisada": "2027-01-01T22:19:27+00:00"
+          "ultima_partida_analisada": "2027-01-02T00:17:22+00:00"
         },
         "fpp": {
-          "partidas_conhecidas": 69,
-          "partidas_analisadas": 69,
+          "partidas_conhecidas": 79,
+          "partidas_analisadas": 79,
           "jogadores": [
             {
               "nick": "Alien--__--",
@@ -48593,7 +49160,7 @@
             {
               "nick": "tematoo",
               "account_id": "account.7cda964932ff4814830bbd59a4dc1a6b",
-              "partidas": 7,
+              "partidas": 8,
               "hs": {
                 "sniper": 1,
                 "dmr": 1,
@@ -48664,12 +49231,12 @@
                 }
               },
               "coletados": {
-                "boost": 36,
-                "cura": 111,
+                "boost": 37,
+                "cura": 112,
                 "fumaca": 18,
-                "granada": 29,
-                "municao": 2048,
-                "kits": 22
+                "granada": 30,
+                "municao": 2108,
+                "kits": 23
               },
               "usados": {
                 "boost": 17,
@@ -48678,46 +49245,97 @@
                 "granada": 16,
                 "kits": 6
               },
-              "mortes": 7,
-              "mortes_validas": 3,
+              "mortes": 9,
+              "mortes_validas": 5,
               "mortes_saldo_zero": {
-                "boost": 1,
-                "cura": 1,
-                "fumaca": 1,
-                "granada": 2
+                "boost": 2,
+                "cura": 2,
+                "fumaca": 3,
+                "granada": 3
               },
               "eventos_inconsistentes": 5,
               "vida_baixa_sem_cura_estimada": 1
             },
             {
-              "nick": "VoVoGOW",
-              "account_id": "account.2e97d952620847b686871c6342733de0",
+              "nick": "TODDNH0",
+              "account_id": "account.56b6986a33ea43ee84cea16858513101",
               "partidas": 3,
               "hs": {
-                "sniper": 6,
+                "sniper": 0,
+                "dmr": 0,
+                "outras": 0
+              },
+              "recorde_hs": 0,
+              "recorde_partida": null,
+              "hs_nao_classificados": 0,
+              "kills_bot": 0,
+              "kills_player": 0,
+              "dano_azul": 0,
+              "dano_queda": 0,
+              "mortes_azul": 0,
+              "armas": {
+                "AK47": {
+                  "disparos": 0,
+                  "acertos": 1,
+                  "dano": 21.599998474121094,
+                  "partidas": 1
+                }
+              },
+              "coletados": {
+                "boost": 4,
+                "cura": 8,
+                "fumaca": 2,
+                "granada": 1,
+                "municao": 182,
+                "kits": 3
+              },
+              "usados": {
+                "boost": 1,
+                "cura": 5,
+                "fumaca": 0,
+                "granada": 0,
+                "kits": 0
+              },
+              "mortes": 2,
+              "mortes_validas": 2,
+              "mortes_saldo_zero": {
+                "boost": 1,
+                "cura": 1,
+                "fumaca": 1,
+                "granada": 1
+              },
+              "eventos_inconsistentes": 0,
+              "vida_baixa_sem_cura_estimada": 3
+            },
+            {
+              "nick": "VoVoGOW",
+              "account_id": "account.2e97d952620847b686871c6342733de0",
+              "partidas": 9,
+              "hs": {
+                "sniper": 7,
                 "dmr": 0,
                 "outras": 5
               },
               "recorde_hs": 6,
               "recorde_partida": "3efc5a8d-d1a4-477f-a3f5-e18038a359a4",
-              "hs_nao_classificados": 0,
-              "kills_bot": 35,
-              "kills_player": 0,
-              "dano_azul": 0,
+              "hs_nao_classificados": 1,
+              "kills_bot": 43,
+              "kills_player": 6,
+              "dano_azul": 337.39964962005615,
               "dano_queda": 7.598485946655273,
               "mortes_azul": 0,
               "armas": {
                 "BerylM762": {
                   "disparos": 0,
-                  "acertos": 21,
-                  "dano": 488.25406074523926,
-                  "partidas": 2
+                  "acertos": 39,
+                  "dano": 890.3040609359741,
+                  "partidas": 3
                 },
                 "M24": {
                   "disparos": 0,
-                  "acertos": 34,
-                  "dano": 1593.795181274414,
-                  "partidas": 2
+                  "acertos": 52,
+                  "dano": 2425.161853790283,
+                  "partidas": 3
                 },
                 "UMP": {
                   "disparos": 0,
@@ -48736,32 +49354,62 @@
                   "acertos": 11,
                   "dano": 584.7340545654297,
                   "partidas": 1
+                },
+                "ACE32": {
+                  "disparos": 0,
+                  "acertos": 11,
+                  "dano": 220.4199981689453,
+                  "partidas": 3
+                },
+                "VSS": {
+                  "disparos": 0,
+                  "acertos": 1,
+                  "dano": 23.99746322631836,
+                  "partidas": 1
+                },
+                "MP5K": {
+                  "disparos": 0,
+                  "acertos": 5,
+                  "dano": 100.00000190734863,
+                  "partidas": 1
+                },
+                "HK416": {
+                  "disparos": 0,
+                  "acertos": 17,
+                  "dano": 355.1999979019165,
+                  "partidas": 1
+                },
+                "Mk12": {
+                  "disparos": 0,
+                  "acertos": 2,
+                  "dano": 51.476219177246094,
+                  "partidas": 1
                 }
               },
               "coletados": {
-                "boost": 11,
-                "cura": 37,
-                "fumaca": 15,
-                "granada": 9,
-                "municao": 1449,
-                "kits": 17
+                "boost": 50,
+                "cura": 122,
+                "fumaca": 31,
+                "granada": 24,
+                "municao": 3913,
+                "kits": 50
               },
               "usados": {
-                "boost": 9,
-                "cura": 4,
-                "fumaca": 8,
-                "granada": 4,
-                "kits": 3
+                "boost": 24,
+                "cura": 28,
+                "fumaca": 22,
+                "granada": 17,
+                "kits": 13
               },
-              "mortes": 2,
-              "mortes_validas": 0,
+              "mortes": 8,
+              "mortes_validas": 1,
               "mortes_saldo_zero": {
                 "boost": 0,
                 "cura": 0,
                 "fumaca": 0,
                 "granada": 0
               },
-              "eventos_inconsistentes": 3,
+              "eventos_inconsistentes": 8,
               "vida_baixa_sem_cura_estimada": 0
             },
             {
@@ -48904,10 +49552,21 @@
             ]
           },
           "alvos_cla": {
-            "partidas_conhecidas": 69,
-            "partidas_analisadas": 69,
-            "total_eliminacoes": 59,
+            "partidas_conhecidas": 79,
+            "partidas_analisadas": 79,
+            "total_eliminacoes": 65,
             "alvos": [
+              {
+                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "nick": "Al3nzera",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
               {
                 "account_id": "account.934f6e2ffd6f4800aa9538bbf439c32a",
                 "nick": "BlazeBro",
@@ -49228,6 +49887,17 @@
                 ]
               },
               {
+                "account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "nick": "LucianoLedur",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.cdec35c03e804556bb135a0f91b11635",
                 "nick": "lvunlindner",
                 "eliminacoes": 1,
@@ -49459,6 +50129,17 @@
                 ]
               },
               {
+                "account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "nick": "TheGuii",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.f7ad532548284bc691ae54da97dbab35",
                 "nick": "ThePlayer2x",
                 "eliminacoes": 1,
@@ -49476,6 +50157,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "Droga-eo-Mineiro",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "nick": "vulgoLEITAO",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -49503,12 +50195,34 @@
                 ]
               },
               {
+                "account_id": "account.892feffd34ed465298268423f35044a9",
+                "nick": "Xhascklov_BR",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.675a63fd353e4fb090e2b443b6bcaf96",
                 "nick": "xPainRTXx-_-",
                 "eliminacoes": 1,
                 "mais_eliminado_por": [
                   {
                     "nick": "BrtHunt3r_",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "nick": "XTUDA0",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -49559,6 +50273,13 @@
               }
             ],
             "duplas": [
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "vitima": "Al3nzera",
+                "eliminacoes": 1
+              },
               {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
@@ -49763,6 +50484,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "vitima": "LucianoLedur",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.cdec35c03e804556bb135a0f91b11635",
@@ -49910,6 +50638,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "vitima": "TheGuii",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.927da79266aa48e59d0550e4ef40e100",
                 "matador": "SailreX",
                 "vitima_account_id": "account.f7ad532548284bc691ae54da97dbab35",
@@ -49921,6 +50656,13 @@
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.7d7b6fd678164d99a12758709a7ae333",
                 "vitima": "Topocai",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "vitima": "vulgoLEITAO",
                 "eliminacoes": 1
               },
               {
@@ -49938,10 +50680,24 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.892feffd34ed465298268423f35044a9",
+                "vitima": "Xhascklov_BR",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.b84690326eb54029b9f815ca138ee437",
                 "matador": "BrtHunt3r_",
                 "vitima_account_id": "account.675a63fd353e4fb090e2b443b6bcaf96",
                 "vitima": "xPainRTXx-_-",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "vitima": "XTUDA0",
                 "eliminacoes": 1
               },
               {
@@ -49976,7 +50732,7 @@
           },
           "partidas_anteriores_semana": 0,
           "primeira_partida_analisada": "2027-01-01T03:38:35+00:00",
-          "ultima_partida_analisada": "2027-01-01T22:17:17+00:00"
+          "ultima_partida_analisada": "2027-01-02T00:17:22+00:00"
         },
         "tpp": {
           "partidas_conhecidas": 33,
@@ -50855,8 +51611,8 @@
           "ultima_partida_analisada": "2027-01-01T22:19:27+00:00"
         },
         "squad-fpp": {
-          "partidas_conhecidas": 66,
-          "partidas_analisadas": 66,
+          "partidas_conhecidas": 76,
+          "partidas_analisadas": 76,
           "jogadores": [
             {
               "nick": "BrtHunt3r_",
@@ -51734,7 +52490,7 @@
             {
               "nick": "tematoo",
               "account_id": "account.7cda964932ff4814830bbd59a4dc1a6b",
-              "partidas": 7,
+              "partidas": 8,
               "hs": {
                 "sniper": 1,
                 "dmr": 1,
@@ -51805,12 +52561,12 @@
                 }
               },
               "coletados": {
-                "boost": 36,
-                "cura": 111,
+                "boost": 37,
+                "cura": 112,
                 "fumaca": 18,
-                "granada": 29,
-                "municao": 2048,
-                "kits": 22
+                "granada": 30,
+                "municao": 2108,
+                "kits": 23
               },
               "usados": {
                 "boost": 17,
@@ -51819,46 +52575,97 @@
                 "granada": 16,
                 "kits": 6
               },
-              "mortes": 7,
-              "mortes_validas": 3,
+              "mortes": 9,
+              "mortes_validas": 5,
               "mortes_saldo_zero": {
-                "boost": 1,
-                "cura": 1,
-                "fumaca": 1,
-                "granada": 2
+                "boost": 2,
+                "cura": 2,
+                "fumaca": 3,
+                "granada": 3
               },
               "eventos_inconsistentes": 5,
               "vida_baixa_sem_cura_estimada": 1
             },
             {
-              "nick": "VoVoGOW",
-              "account_id": "account.2e97d952620847b686871c6342733de0",
+              "nick": "TODDNH0",
+              "account_id": "account.56b6986a33ea43ee84cea16858513101",
               "partidas": 3,
               "hs": {
-                "sniper": 6,
+                "sniper": 0,
+                "dmr": 0,
+                "outras": 0
+              },
+              "recorde_hs": 0,
+              "recorde_partida": null,
+              "hs_nao_classificados": 0,
+              "kills_bot": 0,
+              "kills_player": 0,
+              "dano_azul": 0,
+              "dano_queda": 0,
+              "mortes_azul": 0,
+              "armas": {
+                "AK47": {
+                  "disparos": 0,
+                  "acertos": 1,
+                  "dano": 21.599998474121094,
+                  "partidas": 1
+                }
+              },
+              "coletados": {
+                "boost": 4,
+                "cura": 8,
+                "fumaca": 2,
+                "granada": 1,
+                "municao": 182,
+                "kits": 3
+              },
+              "usados": {
+                "boost": 1,
+                "cura": 5,
+                "fumaca": 0,
+                "granada": 0,
+                "kits": 0
+              },
+              "mortes": 2,
+              "mortes_validas": 2,
+              "mortes_saldo_zero": {
+                "boost": 1,
+                "cura": 1,
+                "fumaca": 1,
+                "granada": 1
+              },
+              "eventos_inconsistentes": 0,
+              "vida_baixa_sem_cura_estimada": 3
+            },
+            {
+              "nick": "VoVoGOW",
+              "account_id": "account.2e97d952620847b686871c6342733de0",
+              "partidas": 9,
+              "hs": {
+                "sniper": 7,
                 "dmr": 0,
                 "outras": 5
               },
               "recorde_hs": 6,
               "recorde_partida": "3efc5a8d-d1a4-477f-a3f5-e18038a359a4",
-              "hs_nao_classificados": 0,
-              "kills_bot": 35,
-              "kills_player": 0,
-              "dano_azul": 0,
+              "hs_nao_classificados": 1,
+              "kills_bot": 43,
+              "kills_player": 6,
+              "dano_azul": 337.39964962005615,
               "dano_queda": 7.598485946655273,
               "mortes_azul": 0,
               "armas": {
                 "BerylM762": {
                   "disparos": 0,
-                  "acertos": 21,
-                  "dano": 488.25406074523926,
-                  "partidas": 2
+                  "acertos": 39,
+                  "dano": 890.3040609359741,
+                  "partidas": 3
                 },
                 "M24": {
                   "disparos": 0,
-                  "acertos": 34,
-                  "dano": 1593.795181274414,
-                  "partidas": 2
+                  "acertos": 52,
+                  "dano": 2425.161853790283,
+                  "partidas": 3
                 },
                 "UMP": {
                   "disparos": 0,
@@ -51877,32 +52684,62 @@
                   "acertos": 11,
                   "dano": 584.7340545654297,
                   "partidas": 1
+                },
+                "ACE32": {
+                  "disparos": 0,
+                  "acertos": 11,
+                  "dano": 220.4199981689453,
+                  "partidas": 3
+                },
+                "VSS": {
+                  "disparos": 0,
+                  "acertos": 1,
+                  "dano": 23.99746322631836,
+                  "partidas": 1
+                },
+                "MP5K": {
+                  "disparos": 0,
+                  "acertos": 5,
+                  "dano": 100.00000190734863,
+                  "partidas": 1
+                },
+                "HK416": {
+                  "disparos": 0,
+                  "acertos": 17,
+                  "dano": 355.1999979019165,
+                  "partidas": 1
+                },
+                "Mk12": {
+                  "disparos": 0,
+                  "acertos": 2,
+                  "dano": 51.476219177246094,
+                  "partidas": 1
                 }
               },
               "coletados": {
-                "boost": 11,
-                "cura": 37,
-                "fumaca": 15,
-                "granada": 9,
-                "municao": 1449,
-                "kits": 17
+                "boost": 50,
+                "cura": 122,
+                "fumaca": 31,
+                "granada": 24,
+                "municao": 3913,
+                "kits": 50
               },
               "usados": {
-                "boost": 9,
-                "cura": 4,
-                "fumaca": 8,
-                "granada": 4,
-                "kits": 3
+                "boost": 24,
+                "cura": 28,
+                "fumaca": 22,
+                "granada": 17,
+                "kits": 13
               },
-              "mortes": 2,
-              "mortes_validas": 0,
+              "mortes": 8,
+              "mortes_validas": 1,
               "mortes_saldo_zero": {
                 "boost": 0,
                 "cura": 0,
                 "fumaca": 0,
                 "granada": 0
               },
-              "eventos_inconsistentes": 3,
+              "eventos_inconsistentes": 8,
               "vida_baixa_sem_cura_estimada": 0
             },
             {
@@ -52045,10 +52882,21 @@
             ]
           },
           "alvos_cla": {
-            "partidas_conhecidas": 66,
-            "partidas_analisadas": 66,
-            "total_eliminacoes": 58,
+            "partidas_conhecidas": 76,
+            "partidas_analisadas": 76,
+            "total_eliminacoes": 64,
             "alvos": [
+              {
+                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "nick": "Al3nzera",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
               {
                 "account_id": "account.934f6e2ffd6f4800aa9538bbf439c32a",
                 "nick": "BlazeBro",
@@ -52358,6 +53206,17 @@
                 ]
               },
               {
+                "account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "nick": "LucianoLedur",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.cdec35c03e804556bb135a0f91b11635",
                 "nick": "lvunlindner",
                 "eliminacoes": 1,
@@ -52589,6 +53448,17 @@
                 ]
               },
               {
+                "account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "nick": "TheGuii",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.f7ad532548284bc691ae54da97dbab35",
                 "nick": "ThePlayer2x",
                 "eliminacoes": 1,
@@ -52606,6 +53476,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "Droga-eo-Mineiro",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "nick": "vulgoLEITAO",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -52633,12 +53514,34 @@
                 ]
               },
               {
+                "account_id": "account.892feffd34ed465298268423f35044a9",
+                "nick": "Xhascklov_BR",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.675a63fd353e4fb090e2b443b6bcaf96",
                 "nick": "xPainRTXx-_-",
                 "eliminacoes": 1,
                 "mais_eliminado_por": [
                   {
                     "nick": "BrtHunt3r_",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "nick": "XTUDA0",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -52689,6 +53592,13 @@
               }
             ],
             "duplas": [
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "vitima": "Al3nzera",
+                "eliminacoes": 1
+              },
               {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
@@ -52886,6 +53796,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "vitima": "LucianoLedur",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.cdec35c03e804556bb135a0f91b11635",
@@ -53033,6 +53950,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "vitima": "TheGuii",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.927da79266aa48e59d0550e4ef40e100",
                 "matador": "SailreX",
                 "vitima_account_id": "account.f7ad532548284bc691ae54da97dbab35",
@@ -53044,6 +53968,13 @@
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.7d7b6fd678164d99a12758709a7ae333",
                 "vitima": "Topocai",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "vitima": "vulgoLEITAO",
                 "eliminacoes": 1
               },
               {
@@ -53061,10 +53992,24 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.892feffd34ed465298268423f35044a9",
+                "vitima": "Xhascklov_BR",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.b84690326eb54029b9f815ca138ee437",
                 "matador": "BrtHunt3r_",
                 "vitima_account_id": "account.675a63fd353e4fb090e2b443b6bcaf96",
                 "vitima": "xPainRTXx-_-",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "vitima": "XTUDA0",
                 "eliminacoes": 1
               },
               {
@@ -53099,7 +54044,7 @@
           },
           "partidas_anteriores_semana": 0,
           "primeira_partida_analisada": "2027-01-01T03:38:35+00:00",
-          "ultima_partida_analisada": "2027-01-01T22:17:17+00:00"
+          "ultima_partida_analisada": "2027-01-02T00:17:22+00:00"
         },
         "duo-fpp": {
           "partidas_conhecidas": 3,
@@ -54183,11 +55128,11 @@
     },
     "temporada": {
       "inicio": "2026-11-04T08:43:27+00:00",
-      "ate": "2027-01-01T22:48:49+00:00",
+      "ate": "2027-01-02T03:32:32+00:00",
       "grupos": {
         "todos": {
-          "partidas_conhecidas": 6480,
-          "partidas_analisadas": 6480,
+          "partidas_conhecidas": 6491,
+          "partidas_analisadas": 6491,
           "jogadores": [
             {
               "nick": "99_C4IO",
@@ -61506,7 +62451,7 @@
             {
               "nick": "tematoo",
               "account_id": "account.7cda964932ff4814830bbd59a4dc1a6b",
-              "partidas": 168,
+              "partidas": 170,
               "hs": {
                 "sniper": 25,
                 "dmr": 12,
@@ -61518,7 +62463,7 @@
               "kills_bot": 72,
               "kills_player": 149,
               "dano_azul": 3899.2355030737817,
-              "dano_queda": 215.4068208038807,
+              "dano_queda": 224.95518544316292,
               "mortes_azul": 4,
               "armas": {
                 "HK416": {
@@ -61721,12 +62666,12 @@
                 }
               },
               "coletados": {
-                "boost": 762,
-                "cura": 2018,
+                "boost": 763,
+                "cura": 2019,
                 "fumaca": 308,
-                "granada": 416,
-                "municao": 45521,
-                "kits": 473
+                "granada": 417,
+                "municao": 45581,
+                "kits": 474
               },
               "usados": {
                 "boost": 233,
@@ -61735,16 +62680,16 @@
                 "granada": 261,
                 "kits": 142
               },
-              "mortes": 173,
-              "mortes_validas": 37,
+              "mortes": 176,
+              "mortes_validas": 40,
               "mortes_saldo_zero": {
-                "boost": 13,
-                "cura": 11,
-                "fumaca": 27,
-                "granada": 27
+                "boost": 15,
+                "cura": 13,
+                "fumaca": 30,
+                "granada": 29
               },
               "eventos_inconsistentes": 133,
-              "vida_baixa_sem_cura_estimada": 161
+              "vida_baixa_sem_cura_estimada": 162
             },
             {
               "nick": "To-Brinks",
@@ -61974,7 +62919,7 @@
             {
               "nick": "TODDNH0",
               "account_id": "account.56b6986a33ea43ee84cea16858513101",
-              "partidas": 325,
+              "partidas": 328,
               "hs": {
                 "sniper": 27,
                 "dmr": 16,
@@ -62015,9 +62960,9 @@
                 },
                 "AK47": {
                   "disparos": 0,
-                  "acertos": 158,
-                  "dano": 4583.2044105529785,
-                  "partidas": 32
+                  "acertos": 159,
+                  "dano": 4604.8044090271,
+                  "partidas": 33
                 },
                 "FNFal": {
                   "disparos": 0,
@@ -62207,60 +63152,60 @@
                 }
               },
               "coletados": {
-                "boost": 2059,
-                "cura": 3912,
-                "fumaca": 533,
-                "granada": 1020,
-                "municao": 93985,
-                "kits": 1046
+                "boost": 2063,
+                "cura": 3920,
+                "fumaca": 535,
+                "granada": 1021,
+                "municao": 94167,
+                "kits": 1049
               },
               "usados": {
-                "boost": 628,
-                "cura": 633,
+                "boost": 629,
+                "cura": 638,
                 "fumaca": 104,
                 "granada": 366,
                 "kits": 248
               },
-              "mortes": 323,
-              "mortes_validas": 113,
+              "mortes": 325,
+              "mortes_validas": 115,
               "mortes_saldo_zero": {
-                "boost": 56,
-                "cura": 56,
-                "fumaca": 81,
-                "granada": 75
+                "boost": 57,
+                "cura": 57,
+                "fumaca": 82,
+                "granada": 76
               },
               "eventos_inconsistentes": 210,
-              "vida_baixa_sem_cura_estimada": 146
+              "vida_baixa_sem_cura_estimada": 149
             },
             {
               "nick": "VoVoGOW",
               "account_id": "account.2e97d952620847b686871c6342733de0",
-              "partidas": 293,
+              "partidas": 299,
               "hs": {
-                "sniper": 72,
+                "sniper": 73,
                 "dmr": 10,
                 "outras": 168
               },
               "recorde_hs": 6,
               "recorde_partida": "1670ef0a-546b-43cb-89dc-ebdd3d5d48ae",
-              "hs_nao_classificados": 2,
-              "kills_bot": 924,
-              "kills_player": 247,
-              "dano_azul": 7557.073215644341,
+              "hs_nao_classificados": 3,
+              "kills_bot": 932,
+              "kills_player": 253,
+              "dano_azul": 7894.472865264397,
               "dano_queda": 365.742515736074,
               "mortes_azul": 3,
               "armas": {
                 "MP5K": {
                   "disparos": 0,
-                  "acertos": 128,
-                  "dano": 3020.2286252975464,
-                  "partidas": 18
+                  "acertos": 133,
+                  "dano": 3120.228627204895,
+                  "partidas": 19
                 },
                 "ACE32": {
                   "disparos": 0,
-                  "acertos": 1646,
-                  "dano": 41549.5735373497,
-                  "partidas": 164
+                  "acertos": 1657,
+                  "dano": 41769.993535518646,
+                  "partidas": 167
                 },
                 "Kar98k": {
                   "disparos": 0,
@@ -62276,9 +63221,9 @@
                 },
                 "M24": {
                   "disparos": 0,
-                  "acertos": 424,
-                  "dano": 21290.336799621582,
-                  "partidas": 81
+                  "acertos": 442,
+                  "dano": 22121.70347213745,
+                  "partidas": 82
                 },
                 "MG3": {
                   "disparos": 0,
@@ -62312,9 +63257,9 @@
                 },
                 "BerylM762": {
                   "disparos": 0,
-                  "acertos": 177,
-                  "dano": 5061.676404953003,
-                  "partidas": 22
+                  "acertos": 195,
+                  "dano": 5463.726405143738,
+                  "partidas": 23
                 },
                 "Mk47Mutant": {
                   "disparos": 0,
@@ -62348,9 +63293,9 @@
                 },
                 "HK416": {
                   "disparos": 0,
-                  "acertos": 105,
-                  "dano": 2913.635230064392,
-                  "partidas": 14
+                  "acertos": 122,
+                  "dano": 3268.8352279663086,
+                  "partidas": 15
                 },
                 "L6": {
                   "disparos": 0,
@@ -62360,9 +63305,9 @@
                 },
                 "VSS": {
                   "disparos": 0,
-                  "acertos": 31,
-                  "dano": 846.0041923522949,
-                  "partidas": 5
+                  "acertos": 32,
+                  "dano": 870.0016555786133,
+                  "partidas": 6
                 },
                 "SCAR-L": {
                   "disparos": 0,
@@ -62390,9 +63335,9 @@
                 },
                 "Mk12": {
                   "disparos": 0,
-                  "acertos": 97,
-                  "dano": 2485.810859680176,
-                  "partidas": 12
+                  "acertos": 99,
+                  "dano": 2537.287078857422,
+                  "partidas": 13
                 },
                 "FNFal": {
                   "disparos": 0,
@@ -62492,29 +63437,29 @@
                 }
               },
               "coletados": {
-                "boost": 2022,
-                "cura": 2931,
-                "fumaca": 905,
-                "granada": 879,
-                "municao": 150606,
-                "kits": 1208
+                "boost": 2061,
+                "cura": 3016,
+                "fumaca": 921,
+                "granada": 894,
+                "municao": 153070,
+                "kits": 1241
               },
               "usados": {
-                "boost": 763,
-                "cura": 471,
-                "fumaca": 344,
-                "granada": 423,
-                "kits": 278
+                "boost": 778,
+                "cura": 495,
+                "fumaca": 358,
+                "granada": 436,
+                "kits": 288
               },
-              "mortes": 223,
-              "mortes_validas": 33,
+              "mortes": 229,
+              "mortes_validas": 34,
               "mortes_saldo_zero": {
                 "boost": 15,
                 "cura": 15,
                 "fumaca": 16,
                 "granada": 16
               },
-              "eventos_inconsistentes": 257,
+              "eventos_inconsistentes": 262,
               "vida_baixa_sem_cura_estimada": 109
             },
             {
@@ -65062,9 +66007,9 @@
             ]
           },
           "alvos_cla": {
-            "partidas_conhecidas": 6480,
-            "partidas_analisadas": 4899,
-            "total_eliminacoes": 5200,
+            "partidas_conhecidas": 6491,
+            "partidas_analisadas": 4910,
+            "total_eliminacoes": 5206,
             "alvos": [
               {
                 "account_id": "account.5cf60351d9774fa7bdb5ffc39909a67b",
@@ -68659,6 +69604,21 @@
                   },
                   {
                     "nick": "Pisanoslixo",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "nick": "Al3nzera",
+                "eliminacoes": 2,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "LAUANNA7788",
+                    "eliminacoes": 1
+                  },
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -75266,17 +76226,6 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "Padre0027",
-                    "eliminacoes": 1
-                  }
-                ]
-              },
-              {
-                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
-                "nick": "Al3nzera",
-                "eliminacoes": 1,
-                "mais_eliminado_por": [
-                  {
-                    "nick": "LAUANNA7788",
                     "eliminacoes": 1
                   }
                 ]
@@ -95709,6 +96658,17 @@
                 ]
               },
               {
+                "account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "nick": "LucianoLedur",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.97efc3353da9489f8de8b886f74723f9",
                 "nick": "LucifernandisZO",
                 "eliminacoes": 1,
@@ -109932,6 +110892,17 @@
                 ]
               },
               {
+                "account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "nick": "TheGuii",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.7044c3cbf59143f58c5b24c8ad527841",
                 "nick": "TheKillerBrRs",
                 "eliminacoes": 1,
@@ -112649,6 +113620,17 @@
                 ]
               },
               {
+                "account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "nick": "vulgoLEITAO",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.0c16033603534d7e86dfa5dc0dc0702a",
                 "nick": "vulneradordeanos",
                 "eliminacoes": 1,
@@ -113639,6 +114621,17 @@
                 ]
               },
               {
+                "account_id": "account.892feffd34ed465298268423f35044a9",
+                "nick": "Xhascklov_BR",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.ec58620e3b3943b284ba0244d3a2a8ea",
                 "nick": "Xiarinho",
                 "eliminacoes": 1,
@@ -113964,6 +114957,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "CalanguinhoFPS",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "nick": "XTUDA0",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -117494,6 +118498,13 @@
               {
                 "matador_account_id": "account.e895e878b36b4411a55c09fe313a9b33",
                 "matador": "LAUANNA7788",
+                "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "vitima": "Al3nzera",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
                 "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
                 "vitima": "Al3nzera",
                 "eliminacoes": 1
@@ -134719,6 +135730,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "vitima": "LucianoLedur",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.6f00dd75aca345d595e05061babc1a1f",
                 "matador": "Pisanoslixo",
                 "vitima_account_id": "account.97efc3353da9489f8de8b886f74723f9",
@@ -146528,6 +147546,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "vitima": "TheGuii",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.723ea574595f4d78b99da5992496309e",
                 "matador": "Japones-Negao",
                 "vitima_account_id": "account.7044c3cbf59143f58c5b24c8ad527841",
@@ -148670,6 +149695,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "vitima": "vulgoLEITAO",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.9bd078e4cc3943988b165aff1c437533",
                 "matador": "CalanguinhoFPS",
                 "vitima_account_id": "account.0c16033603534d7e86dfa5dc0dc0702a",
@@ -149475,6 +150507,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.892feffd34ed465298268423f35044a9",
+                "vitima": "Xhascklov_BR",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.47bd9b479ebe4f7da075ccad245a828f",
                 "matador": "ROGER__BR",
                 "vitima_account_id": "account.ec58620e3b3943b284ba0244d3a2a8ea",
@@ -149710,6 +150749,13 @@
                 "matador": "CalanguinhoFPS",
                 "vitima_account_id": "account.387691d3a7bd4b8cbc8b9d49eb55c4e5",
                 "vitima": "XtrikeV9",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "vitima": "XTUDA0",
                 "eliminacoes": 1
               },
               {
@@ -151018,11 +152064,11 @@
           },
           "partidas_anteriores_semana": 5919,
           "primeira_partida_analisada": "2026-11-04T08:43:27+00:00",
-          "ultima_partida_analisada": "2027-01-01T22:19:27+00:00"
+          "ultima_partida_analisada": "2027-01-02T00:17:22+00:00"
         },
         "fpp": {
-          "partidas_conhecidas": 5056,
-          "partidas_analisadas": 5056,
+          "partidas_conhecidas": 5067,
+          "partidas_analisadas": 5067,
           "jogadores": [
             {
               "nick": "Alien--__--",
@@ -157912,7 +158958,7 @@
             {
               "nick": "tematoo",
               "account_id": "account.7cda964932ff4814830bbd59a4dc1a6b",
-              "partidas": 157,
+              "partidas": 159,
               "hs": {
                 "sniper": 24,
                 "dmr": 12,
@@ -157924,7 +158970,7 @@
               "kills_bot": 72,
               "kills_player": 144,
               "dano_azul": 3711.621380481869,
-              "dano_queda": 201.85169184207916,
+              "dano_queda": 211.4000564813614,
               "mortes_azul": 4,
               "armas": {
                 "HK416": {
@@ -158127,12 +159173,12 @@
                 }
               },
               "coletados": {
-                "boost": 721,
-                "cura": 1916,
+                "boost": 722,
+                "cura": 1917,
                 "fumaca": 292,
-                "granada": 384,
-                "municao": 42873,
-                "kits": 451
+                "granada": 385,
+                "municao": 42933,
+                "kits": 452
               },
               "usados": {
                 "boost": 217,
@@ -158141,16 +159187,16 @@
                 "granada": 242,
                 "kits": 130
               },
-              "mortes": 162,
-              "mortes_validas": 34,
+              "mortes": 165,
+              "mortes_validas": 37,
               "mortes_saldo_zero": {
-                "boost": 12,
-                "cura": 10,
-                "fumaca": 24,
-                "granada": 25
+                "boost": 14,
+                "cura": 12,
+                "fumaca": 27,
+                "granada": 27
               },
               "eventos_inconsistentes": 125,
-              "vida_baixa_sem_cura_estimada": 140
+              "vida_baixa_sem_cura_estimada": 141
             },
             {
               "nick": "To-Brinks",
@@ -158380,7 +159426,7 @@
             {
               "nick": "TODDNH0",
               "account_id": "account.56b6986a33ea43ee84cea16858513101",
-              "partidas": 286,
+              "partidas": 289,
               "hs": {
                 "sniper": 27,
                 "dmr": 16,
@@ -158421,9 +159467,9 @@
                 },
                 "AK47": {
                   "disparos": 0,
-                  "acertos": 136,
-                  "dano": 3998.6268577575684,
-                  "partidas": 28
+                  "acertos": 137,
+                  "dano": 4020.2268562316895,
+                  "partidas": 29
                 },
                 "FNFal": {
                   "disparos": 0,
@@ -158613,54 +159659,54 @@
                 }
               },
               "coletados": {
-                "boost": 1792,
-                "cura": 3411,
-                "fumaca": 470,
-                "granada": 921,
-                "municao": 83439,
-                "kits": 920
+                "boost": 1796,
+                "cura": 3419,
+                "fumaca": 472,
+                "granada": 922,
+                "municao": 83621,
+                "kits": 923
               },
               "usados": {
-                "boost": 562,
-                "cura": 550,
+                "boost": 563,
+                "cura": 555,
                 "fumaca": 95,
                 "granada": 326,
                 "kits": 218
               },
-              "mortes": 284,
-              "mortes_validas": 98,
+              "mortes": 286,
+              "mortes_validas": 100,
               "mortes_saldo_zero": {
-                "boost": 47,
-                "cura": 47,
-                "fumaca": 69,
-                "granada": 63
+                "boost": 48,
+                "cura": 48,
+                "fumaca": 70,
+                "granada": 64
               },
               "eventos_inconsistentes": 186,
-              "vida_baixa_sem_cura_estimada": 139
+              "vida_baixa_sem_cura_estimada": 142
             },
             {
               "nick": "VoVoGOW",
               "account_id": "account.2e97d952620847b686871c6342733de0",
-              "partidas": 288,
+              "partidas": 294,
               "hs": {
-                "sniper": 72,
+                "sniper": 73,
                 "dmr": 10,
                 "outras": 164
               },
               "recorde_hs": 6,
               "recorde_partida": "1670ef0a-546b-43cb-89dc-ebdd3d5d48ae",
-              "hs_nao_classificados": 2,
-              "kills_bot": 895,
-              "kills_player": 239,
-              "dano_azul": 7494.903916736599,
+              "hs_nao_classificados": 3,
+              "kills_bot": 903,
+              "kills_player": 245,
+              "dano_azul": 7832.303566356655,
               "dano_queda": 360.24481361433936,
               "mortes_azul": 3,
               "armas": {
                 "ACE32": {
                   "disparos": 0,
-                  "acertos": 1590,
-                  "dano": 40262.72772836685,
-                  "partidas": 160
+                  "acertos": 1601,
+                  "dano": 40483.1477265358,
+                  "partidas": 163
                 },
                 "Kar98k": {
                   "disparos": 0,
@@ -158676,15 +159722,15 @@
                 },
                 "M24": {
                   "disparos": 0,
-                  "acertos": 411,
-                  "dano": 20617.76602935791,
-                  "partidas": 79
+                  "acertos": 429,
+                  "dano": 21449.13270187378,
+                  "partidas": 80
                 },
                 "MP5K": {
                   "disparos": 0,
-                  "acertos": 122,
-                  "dano": 2820.2286252975464,
-                  "partidas": 17
+                  "acertos": 127,
+                  "dano": 2920.228627204895,
+                  "partidas": 18
                 },
                 "MG3": {
                   "disparos": 0,
@@ -158718,9 +159764,9 @@
                 },
                 "BerylM762": {
                   "disparos": 0,
-                  "acertos": 177,
-                  "dano": 5061.676404953003,
-                  "partidas": 22
+                  "acertos": 195,
+                  "dano": 5463.726405143738,
+                  "partidas": 23
                 },
                 "Mk47Mutant": {
                   "disparos": 0,
@@ -158754,9 +159800,9 @@
                 },
                 "HK416": {
                   "disparos": 0,
-                  "acertos": 100,
-                  "dano": 2789.6352281570435,
-                  "partidas": 13
+                  "acertos": 117,
+                  "dano": 3144.83522605896,
+                  "partidas": 14
                 },
                 "L6": {
                   "disparos": 0,
@@ -158766,9 +159812,9 @@
                 },
                 "VSS": {
                   "disparos": 0,
-                  "acertos": 31,
-                  "dano": 846.0041923522949,
-                  "partidas": 5
+                  "acertos": 32,
+                  "dano": 870.0016555786133,
+                  "partidas": 6
                 },
                 "SCAR-L": {
                   "disparos": 0,
@@ -158796,9 +159842,9 @@
                 },
                 "Mk12": {
                   "disparos": 0,
-                  "acertos": 57,
-                  "dano": 1541.324535369873,
-                  "partidas": 11
+                  "acertos": 59,
+                  "dano": 1592.8007545471191,
+                  "partidas": 12
                 },
                 "FNFal": {
                   "disparos": 0,
@@ -158898,29 +159944,29 @@
                 }
               },
               "coletados": {
-                "boost": 1981,
-                "cura": 2882,
-                "fumaca": 891,
-                "granada": 855,
-                "municao": 146527,
-                "kits": 1189
+                "boost": 2020,
+                "cura": 2967,
+                "fumaca": 907,
+                "granada": 870,
+                "municao": 148991,
+                "kits": 1222
               },
               "usados": {
-                "boost": 744,
-                "cura": 462,
-                "fumaca": 333,
-                "granada": 412,
-                "kits": 270
+                "boost": 759,
+                "cura": 486,
+                "fumaca": 347,
+                "granada": 425,
+                "kits": 280
               },
-              "mortes": 219,
-              "mortes_validas": 33,
+              "mortes": 225,
+              "mortes_validas": 34,
               "mortes_saldo_zero": {
                 "boost": 15,
                 "cura": 15,
                 "fumaca": 16,
                 "granada": 16
               },
-              "eventos_inconsistentes": 252,
+              "eventos_inconsistentes": 257,
               "vida_baixa_sem_cura_estimada": 109
             },
             {
@@ -161456,9 +162502,9 @@
             ]
           },
           "alvos_cla": {
-            "partidas_conhecidas": 5056,
-            "partidas_analisadas": 3830,
-            "total_eliminacoes": 3722,
+            "partidas_conhecidas": 5067,
+            "partidas_analisadas": 3841,
+            "total_eliminacoes": 3728,
             "alvos": [
               {
                 "account_id": "account.5cf60351d9774fa7bdb5ffc39909a67b",
@@ -164719,6 +165765,21 @@
                   },
                   {
                     "nick": "manolobr07",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "nick": "Al3nzera",
+                "eliminacoes": 2,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "LAUANNA7788",
+                    "eliminacoes": 1
+                  },
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -170017,17 +171078,6 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "Padre0027",
-                    "eliminacoes": 1
-                  }
-                ]
-              },
-              {
-                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
-                "nick": "Al3nzera",
-                "eliminacoes": 1,
-                "mais_eliminado_por": [
-                  {
-                    "nick": "LAUANNA7788",
                     "eliminacoes": 1
                   }
                 ]
@@ -183497,6 +184547,17 @@
                 ]
               },
               {
+                "account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "nick": "LucianoLedur",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.0603ed937a874a729af256dc208b2ec8",
                 "nick": "LUCK17009",
                 "eliminacoes": 1,
@@ -192891,6 +193952,17 @@
                 ]
               },
               {
+                "account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "nick": "TheGuii",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.7044c3cbf59143f58c5b24c8ad527841",
                 "nick": "TheKillerBrRs",
                 "eliminacoes": 1,
@@ -194684,6 +195756,17 @@
                 ]
               },
               {
+                "account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "nick": "vulgoLEITAO",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.b826a09b4ea845f6b4e82e16bfc9e8f9",
                 "nick": "vurgin272",
                 "eliminacoes": 1,
@@ -195377,6 +196460,17 @@
                 ]
               },
               {
+                "account_id": "account.892feffd34ed465298268423f35044a9",
+                "nick": "Xhascklov_BR",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.ab31013ed83840ec9cc848bbfdc21d69",
                 "nick": "xibatafina",
                 "eliminacoes": 1,
@@ -195570,6 +196664,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "crazyrock_com_br",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "nick": "XTUDA0",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -198087,6 +199192,13 @@
               {
                 "matador_account_id": "account.e895e878b36b4411a55c09fe313a9b33",
                 "matador": "LAUANNA7788",
+                "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "vitima": "Al3nzera",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
                 "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
                 "vitima": "Al3nzera",
                 "eliminacoes": 1
@@ -210328,6 +211440,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "vitima": "LucianoLedur",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.0603ed937a874a729af256dc208b2ec8",
@@ -218665,6 +219784,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "vitima": "TheGuii",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.723ea574595f4d78b99da5992496309e",
                 "matador": "Japones-Negao",
                 "vitima_account_id": "account.7044c3cbf59143f58c5b24c8ad527841",
@@ -220177,6 +221303,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "vitima": "vulgoLEITAO",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.56b6986a33ea43ee84cea16858513101",
                 "matador": "TODDNH0",
                 "vitima_account_id": "account.b826a09b4ea845f6b4e82e16bfc9e8f9",
@@ -220751,6 +221884,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.892feffd34ed465298268423f35044a9",
+                "vitima": "Xhascklov_BR",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.ab31013ed83840ec9cc848bbfdc21d69",
@@ -220902,6 +222042,13 @@
                 "matador": "crazyrock_com_br",
                 "vitima_account_id": "account.7c562e688a2a4a9b83140911e74967e8",
                 "vitima": "XTK_X",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "vitima": "XTUDA0",
                 "eliminacoes": 1
               },
               {
@@ -221755,7 +222902,7 @@
           },
           "partidas_anteriores_semana": 4632,
           "primeira_partida_analisada": "2026-11-04T09:39:11+00:00",
-          "ultima_partida_analisada": "2027-01-01T21:29:18+00:00"
+          "ultima_partida_analisada": "2027-01-02T00:17:22+00:00"
         },
         "tpp": {
           "partidas_conhecidas": 1361,
@@ -250610,8 +251757,8 @@
           "ultima_partida_analisada": "2027-01-01T22:19:27+00:00"
         },
         "squad-fpp": {
-          "partidas_conhecidas": 4518,
-          "partidas_analisadas": 4518,
+          "partidas_conhecidas": 4529,
+          "partidas_analisadas": 4529,
           "jogadores": [
             {
               "nick": "Alien--__--",
@@ -257333,7 +258480,7 @@
             {
               "nick": "tematoo",
               "account_id": "account.7cda964932ff4814830bbd59a4dc1a6b",
-              "partidas": 156,
+              "partidas": 158,
               "hs": {
                 "sniper": 24,
                 "dmr": 12,
@@ -257345,7 +258492,7 @@
               "kills_bot": 72,
               "kills_player": 143,
               "dano_azul": 3711.621380481869,
-              "dano_queda": 201.85169184207916,
+              "dano_queda": 211.4000564813614,
               "mortes_azul": 4,
               "armas": {
                 "HK416": {
@@ -257548,12 +258695,12 @@
                 }
               },
               "coletados": {
-                "boost": 718,
-                "cura": 1910,
+                "boost": 719,
+                "cura": 1911,
                 "fumaca": 291,
-                "granada": 384,
-                "municao": 42753,
-                "kits": 450
+                "granada": 385,
+                "municao": 42813,
+                "kits": 451
               },
               "usados": {
                 "boost": 217,
@@ -257562,16 +258709,16 @@
                 "granada": 242,
                 "kits": 130
               },
-              "mortes": 161,
-              "mortes_validas": 34,
+              "mortes": 164,
+              "mortes_validas": 37,
               "mortes_saldo_zero": {
-                "boost": 12,
-                "cura": 10,
-                "fumaca": 24,
-                "granada": 25
+                "boost": 14,
+                "cura": 12,
+                "fumaca": 27,
+                "granada": 27
               },
               "eventos_inconsistentes": 124,
-              "vida_baixa_sem_cura_estimada": 140
+              "vida_baixa_sem_cura_estimada": 141
             },
             {
               "nick": "To-Brinks",
@@ -257789,7 +258936,7 @@
             {
               "nick": "TODDNH0",
               "account_id": "account.56b6986a33ea43ee84cea16858513101",
-              "partidas": 278,
+              "partidas": 281,
               "hs": {
                 "sniper": 26,
                 "dmr": 16,
@@ -257830,9 +258977,9 @@
                 },
                 "AK47": {
                   "disparos": 0,
-                  "acertos": 131,
-                  "dano": 3907.926860809326,
-                  "partidas": 27
+                  "acertos": 132,
+                  "dano": 3929.5268592834473,
+                  "partidas": 28
                 },
                 "FNFal": {
                   "disparos": 0,
@@ -258022,54 +259169,54 @@
                 }
               },
               "coletados": {
-                "boost": 1723,
-                "cura": 3327,
-                "fumaca": 457,
-                "granada": 886,
-                "municao": 81986,
-                "kits": 892
+                "boost": 1727,
+                "cura": 3335,
+                "fumaca": 459,
+                "granada": 887,
+                "municao": 82168,
+                "kits": 895
               },
               "usados": {
-                "boost": 537,
-                "cura": 528,
+                "boost": 538,
+                "cura": 533,
                 "fumaca": 93,
                 "granada": 316,
                 "kits": 206
               },
-              "mortes": 278,
-              "mortes_validas": 96,
+              "mortes": 280,
+              "mortes_validas": 98,
               "mortes_saldo_zero": {
-                "boost": 46,
-                "cura": 46,
-                "fumaca": 68,
-                "granada": 62
+                "boost": 47,
+                "cura": 47,
+                "fumaca": 69,
+                "granada": 63
               },
               "eventos_inconsistentes": 182,
-              "vida_baixa_sem_cura_estimada": 139
+              "vida_baixa_sem_cura_estimada": 142
             },
             {
               "nick": "VoVoGOW",
               "account_id": "account.2e97d952620847b686871c6342733de0",
-              "partidas": 222,
+              "partidas": 228,
               "hs": {
-                "sniper": 60,
+                "sniper": 61,
                 "dmr": 8,
                 "outras": 139
               },
               "recorde_hs": 6,
               "recorde_partida": "1670ef0a-546b-43cb-89dc-ebdd3d5d48ae",
-              "hs_nao_classificados": 2,
-              "kills_bot": 790,
-              "kills_player": 185,
-              "dano_azul": 6213.577130099293,
+              "hs_nao_classificados": 3,
+              "kills_bot": 798,
+              "kills_player": 191,
+              "dano_azul": 6550.976779719349,
               "dano_queda": 354.9640172354884,
               "mortes_azul": 2,
               "armas": {
                 "ACE32": {
                   "disparos": 0,
-                  "acertos": 1255,
-                  "dano": 30794.136188983917,
-                  "partidas": 125
+                  "acertos": 1266,
+                  "dano": 31014.556187152863,
+                  "partidas": 128
                 },
                 "Kar98k": {
                   "disparos": 0,
@@ -258085,15 +259232,15 @@
                 },
                 "M24": {
                   "disparos": 0,
-                  "acertos": 344,
-                  "dano": 16952.095750808716,
-                  "partidas": 62
+                  "acertos": 362,
+                  "dano": 17783.462423324585,
+                  "partidas": 63
                 },
                 "MP5K": {
                   "disparos": 0,
-                  "acertos": 116,
-                  "dano": 2676.0262002944946,
-                  "partidas": 15
+                  "acertos": 121,
+                  "dano": 2776.0262022018433,
+                  "partidas": 16
                 },
                 "MG3": {
                   "disparos": 0,
@@ -258127,9 +259274,9 @@
                 },
                 "BerylM762": {
                   "disparos": 0,
-                  "acertos": 162,
-                  "dano": 4614.18363571167,
-                  "partidas": 19
+                  "acertos": 180,
+                  "dano": 5016.233635902405,
+                  "partidas": 20
                 },
                 "Mk47Mutant": {
                   "disparos": 0,
@@ -258163,9 +259310,9 @@
                 },
                 "HK416": {
                   "disparos": 0,
-                  "acertos": 84,
-                  "dano": 2272.2554216384888,
-                  "partidas": 9
+                  "acertos": 101,
+                  "dano": 2627.4554195404053,
+                  "partidas": 10
                 },
                 "SCAR-L": {
                   "disparos": 0,
@@ -258211,9 +259358,9 @@
                 },
                 "Mk12": {
                   "disparos": 0,
-                  "acertos": 51,
-                  "dano": 1380.425636291504,
-                  "partidas": 8
+                  "acertos": 53,
+                  "dano": 1431.90185546875,
+                  "partidas": 9
                 },
                 "Sawnoff": {
                   "disparos": 0,
@@ -258277,9 +259424,9 @@
                 },
                 "VSS": {
                   "disparos": 0,
-                  "acertos": 28,
-                  "dano": 763.3701210021973,
-                  "partidas": 4
+                  "acertos": 29,
+                  "dano": 787.3675842285156,
+                  "partidas": 5
                 },
                 "G18": {
                   "disparos": 0,
@@ -258301,29 +259448,29 @@
                 }
               },
               "coletados": {
-                "boost": 1509,
-                "cura": 2281,
-                "fumaca": 696,
-                "granada": 664,
-                "municao": 116165,
-                "kits": 951
+                "boost": 1548,
+                "cura": 2366,
+                "fumaca": 712,
+                "granada": 679,
+                "municao": 118629,
+                "kits": 984
               },
               "usados": {
-                "boost": 581,
-                "cura": 366,
-                "fumaca": 267,
-                "granada": 342,
-                "kits": 223
+                "boost": 596,
+                "cura": 390,
+                "fumaca": 281,
+                "granada": 355,
+                "kits": 233
               },
-              "mortes": 163,
-              "mortes_validas": 23,
+              "mortes": 169,
+              "mortes_validas": 24,
               "mortes_saldo_zero": {
                 "boost": 11,
                 "cura": 11,
                 "fumaca": 11,
                 "granada": 11
               },
-              "eventos_inconsistentes": 196,
+              "eventos_inconsistentes": 201,
               "vida_baixa_sem_cura_estimada": 101
             },
             {
@@ -260835,9 +261982,9 @@
             ]
           },
           "alvos_cla": {
-            "partidas_conhecidas": 4518,
-            "partidas_analisadas": 3472,
-            "total_eliminacoes": 3301,
+            "partidas_conhecidas": 4529,
+            "partidas_analisadas": 3483,
+            "total_eliminacoes": 3307,
             "alvos": [
               {
                 "account_id": "account.5cf60351d9774fa7bdb5ffc39909a67b",
@@ -263961,6 +265108,21 @@
                   },
                   {
                     "nick": "manolobr07",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "nick": "Al3nzera",
+                "eliminacoes": 2,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "LAUANNA7788",
+                    "eliminacoes": 1
+                  },
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -268479,17 +269641,6 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "TODDNH0",
-                    "eliminacoes": 1
-                  }
-                ]
-              },
-              {
-                "account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
-                "nick": "Al3nzera",
-                "eliminacoes": 1,
-                "mais_eliminado_por": [
-                  {
-                    "nick": "LAUANNA7788",
                     "eliminacoes": 1
                   }
                 ]
@@ -280276,6 +281427,17 @@
                 ]
               },
               {
+                "account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "nick": "LucianoLedur",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.0603ed937a874a729af256dc208b2ec8",
                 "nick": "LUCK17009",
                 "eliminacoes": 1,
@@ -288471,6 +289633,17 @@
                 ]
               },
               {
+                "account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "nick": "TheGuii",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.7044c3cbf59143f58c5b24c8ad527841",
                 "nick": "TheKillerBrRs",
                 "eliminacoes": 1,
@@ -290099,6 +291272,17 @@
                 ]
               },
               {
+                "account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "nick": "vulgoLEITAO",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.b826a09b4ea845f6b4e82e16bfc9e8f9",
                 "nick": "vurgin272",
                 "eliminacoes": 1,
@@ -290748,6 +291932,17 @@
                 ]
               },
               {
+                "account_id": "account.892feffd34ed465298268423f35044a9",
+                "nick": "Xhascklov_BR",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
                 "account_id": "account.ab31013ed83840ec9cc848bbfdc21d69",
                 "nick": "xibatafina",
                 "eliminacoes": 1,
@@ -290941,6 +292136,17 @@
                 "mais_eliminado_por": [
                   {
                     "nick": "crazyrock_com_br",
+                    "eliminacoes": 1
+                  }
+                ]
+              },
+              {
+                "account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "nick": "XTUDA0",
+                "eliminacoes": 1,
+                "mais_eliminado_por": [
+                  {
+                    "nick": "VoVoGOW",
                     "eliminacoes": 1
                   }
                 ]
@@ -293193,6 +294399,13 @@
               {
                 "matador_account_id": "account.e895e878b36b4411a55c09fe313a9b33",
                 "matador": "LAUANNA7788",
+                "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
+                "vitima": "Al3nzera",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
                 "vitima_account_id": "account.8f53364c42c94afcbc71c0b603898fe8",
                 "vitima": "Al3nzera",
                 "eliminacoes": 1
@@ -303992,6 +305205,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.35775308d0444260935da4b3bb242ac7",
+                "vitima": "LucianoLedur",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.0603ed937a874a729af256dc208b2ec8",
@@ -311363,6 +312583,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.6d73e8e9aa8e4b7eb6d5d0ba3320a25d",
+                "vitima": "TheGuii",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.723ea574595f4d78b99da5992496309e",
                 "matador": "Japones-Negao",
                 "vitima_account_id": "account.7044c3cbf59143f58c5b24c8ad527841",
@@ -312686,6 +313913,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.e8c5c9a70a8e463188d8cb49e385874f",
+                "vitima": "vulgoLEITAO",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.56b6986a33ea43ee84cea16858513101",
                 "matador": "TODDNH0",
                 "vitima_account_id": "account.b826a09b4ea845f6b4e82e16bfc9e8f9",
@@ -313218,6 +314452,13 @@
                 "eliminacoes": 1
               },
               {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.892feffd34ed465298268423f35044a9",
+                "vitima": "Xhascklov_BR",
+                "eliminacoes": 1
+              },
+              {
                 "matador_account_id": "account.48a0f801e4374de9989f088b445e9d31",
                 "matador": "Droga-eo-Mineiro",
                 "vitima_account_id": "account.ab31013ed83840ec9cc848bbfdc21d69",
@@ -313355,6 +314596,13 @@
                 "matador": "crazyrock_com_br",
                 "vitima_account_id": "account.7c562e688a2a4a9b83140911e74967e8",
                 "vitima": "XTK_X",
+                "eliminacoes": 1
+              },
+              {
+                "matador_account_id": "account.2e97d952620847b686871c6342733de0",
+                "matador": "VoVoGOW",
+                "vitima_account_id": "account.430ea5f2bf564a7aab1528c3da04370b",
+                "vitima": "XTUDA0",
                 "eliminacoes": 1
               },
               {
@@ -314110,7 +315358,7 @@
           },
           "partidas_anteriores_semana": 4121,
           "primeira_partida_analisada": "2026-11-04T09:39:11+00:00",
-          "ultima_partida_analisada": "2027-01-01T21:29:18+00:00"
+          "ultima_partida_analisada": "2027-01-02T00:17:22+00:00"
         },
         "duo-fpp": {
           "partidas_conhecidas": 538,
